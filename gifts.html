@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang='cs'>
+
+<head>
+	<meta charset='UTF-8'>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
+
+	<link rel='stylesheet' href='styles.css'>
+	<link rel='icon' type='image/x-icon' href='favicon.png'>
+
+	<title>Dárky | Matouš Fiala</title>
+
+	<style>
+		#content {
+			max-width: 110ch;
+		}
+
+		h2 {
+			margin-top: 3em;
+		}
+
+		h3 {
+			color: var(--text_col_lighter);
+			font-weight: 400;
+			margin-top: 2em;
+		}
+
+		.gifts {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+			gap: 2.5em 2em;
+		}
+
+		.gift img {
+			display: block;
+			width: 100%;
+			aspect-ratio: 4 / 3;
+			object-fit: cover;
+			border-radius: 2px;
+			margin-bottom: 0.6em;
+		}
+
+		/* book covers: show the whole cover on a soft background */
+		.gift img.cover {
+			object-fit: contain;
+			background-color: #f4f4f4;
+			padding: 1em 0;
+			box-sizing: border-box;
+		}
+
+		.gift .title {
+			display: inline;
+			line-height: 1.6;
+			-webkit-box-decoration-break: clone;
+			box-decoration-break: clone;
+		}
+
+		.gift .note {
+			font-size: 13px;
+			line-height: 1.5;
+			color: var(--text_col_lighter);
+			margin: 0.4em 0 0;
+			text-align: left;
+		}
+
+		.gift .note a {
+			padding: 0 3px;
+		}
+
+		.gift .meta {
+			display: flex;
+			gap: 1ch;
+			font-size: 13px;
+			color: var(--text_col_lighter);
+			margin-top: 0.4em;
+		}
+
+		.gift .meta .who {
+			color: var(--text_col_darker);
+		}
+	</style>
+</head>
+
+<body>
+
+	<section id='content'>
+		<h1>Dárky</h1>
+		<p>Nápady pro dárky pro mě a Kačku, kdybyste potřebovali tip :)</p>
+
+		<h2>Poukázky</h2>
+		<div class="gifts">
+			<div class="gift">
+				<img src="images/gifts/ambiente.jpg" alt="Restaurace Ambiente" loading="lazy">
+				<a class="title" href="https://darkovapoukazka.ambi.cz/">Restaurace Ambiente</a>
+				<p class="note">Skô, Bufáč</p>
+				<div class="meta"><span class="who">pro oba</span>·<span>libovolná částka</span></div>
+			</div>
+			<div class="gift">
+				<img src="images/gifts/martinus.jpg" alt="Knihkupectví" loading="lazy">
+				<a class="title" href="https://www.martinus.cz/l?categories%5B0%5D=7760">Knihkupectví</a>
+				<p class="note">nejlépe asi Martinus, nebo
+					<a href="https://www.academiaknihy.cz/knihkupectvi/darkove-poukazy/">Academia</a>,
+					<a href="https://knihy.artmap.cz/darkove-poukazy/">ArtMap</a>,
+					<a href="https://www.luxor.cz/">Luxor</a></p>
+				<div class="meta"><span class="who">pro oba</span>·<span>libovolná částka</span></div>
+			</div>
+			<div class="gift">
+				<img src="images/gifts/together.jpg" alt="Restaurace Together" loading="lazy">
+				<a class="title" href="https://www.tgthr.cz/kupkartu/">Restaurace Together</a>
+				<p class="note">Bruxx, Vinohradský parlament, …</p>
+				<div class="meta"><span class="who">pro oba</span>·<span>libovolná částka</span></div>
+			</div>
+			<div class="gift">
+				<img src="images/gifts/yarnqueen.jpg" alt="Yarn Queen" loading="lazy">
+				<a class="title" href="https://www.vlna-prize.cz/darkove-poukazy">Obchod s přízí Yarn Queen</a>
+				<div class="meta"><span class="who">pro K</span>·<span>libovolná částka</span></div>
+			</div>
+			<div class="gift">
+				<img src="images/gifts/ntathome.jpg" alt="National Theatre at Home" loading="lazy">
+				<a class="title" href="https://www.ntathome.com/checkout/subscribe/gift">Záznamy z Anglického národního divadla</a>
+				<div class="meta"><span class="who">pro oba</span>·<span>pod 500 Kč</span></div>
+			</div>
+		</div>
+
+		<h2>Knížky</h2>
+
+		<h3>Česky</h3>
+		<div class="gifts">
+			<div class="gift">
+				<img class="cover" src="images/gifts/fika.jpg" alt="Fika" loading="lazy">
+				<a class="title" href="https://www.nejlevnejsi-knihy.cz/kniha/fika-sladka-svedska-kucharka-devce-u-plotny_44666167.html">Fika, Sladká švédská kuchařka</a>
+				<div class="meta"><span class="who">pro K</span>·<span>500–1000 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/identita.jpg" alt="Identita" loading="lazy">
+				<a class="title" href="https://shop.bontonfilm.cz/cs/identita/3723-identita-pribeh-ceskeho-grafickeho-designu.html">Identita: Příběh českého grafického designu</a>
+				<div class="meta"><span class="who">pro oba</span>·<span>nad 1000 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/spravedlivy-rust.jpg" alt="Spravedlivý růst" loading="lazy">
+				<a class="title" href="https://www.hostbrno.cz/spravedlivy-rust">Spravedlivý růst</a>
+				<div class="meta"><span class="who">pro oba</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/sluzky.jpg" alt="Služky pro všechno" loading="lazy">
+				<a class="title" href="https://www.luxor.cz/v/2175372/sluzky-pro-vsechno">Služky pro všechno</a>
+				<div class="meta"><span class="who">pro M</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/nad-propasti.jpg" alt="Nad propastí" loading="lazy">
+				<a class="title" href="https://www.luxor.cz/v/1619054/nad-propasti">Nad propastí</a>
+				<div class="meta"><span class="who">pro M</span>·<span>500–1000 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img src="images/gifts/piko.jpg" alt="Piko" loading="lazy">
+				<a class="title" href="https://eshop.denikalarm.cz/piko/">Piko</a>
+				<div class="meta"><span class="who">pro M</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/pekingu.jpg" alt="Rozvážím balíky po Pekingu" loading="lazy">
+				<a class="title" href="https://www.hostbrno.cz/rozvazim-baliky-po-pekingu">Rozvážím balíky po Pekingu</a>
+				<div class="meta"><span class="who">pro M</span>·<span>pod 500 Kč</span></div>
+			</div>
+		</div>
+
+		<h3>Anglicky</h3>
+		<div class="gifts">
+			<div class="gift">
+				<img class="cover" src="images/gifts/ravenous.jpg" alt="Ravenous" loading="lazy">
+				<a class="title" href="https://www.knihydobrovsky.cz/kniha/ravenous-738975736">Ravenous</a>
+				<div class="meta"><span class="who">pro K</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/ellies-table.jpg" alt="Ellie's Table" loading="lazy">
+				<a class="title" href="https://www.knihydobrovsky.cz/kniha/ellie-s-table-803133507">Ellie's Table</a>
+				<div class="meta"><span class="who">pro K</span>·<span>500–1000 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/after-1177.jpg" alt="After 1177 B.C." loading="lazy">
+				<a class="title" href="https://www.luxor.cz/v/2176445/after-1177-bc">After 1177 B.C.</a>
+				<div class="meta"><span class="who">pro M</span>·<span>500–1000 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/exhalation.jpg" alt="Exhalation" loading="lazy">
+				<a class="title" href="https://www.luxor.cz/v/2085531/exhalation">Exhalation</a>
+				<div class="meta"><span class="who">pro M</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img class="cover" src="images/gifts/scout-mindset.jpg" alt="Scout Mindset" loading="lazy">
+				<a class="title" href="https://www.luxor.cz/v/2215769/scout-mindset">Scout Mindset</a>
+				<div class="meta"><span class="who">pro M</span>·<span>pod 500 Kč</span></div>
+			</div>
+		</div>
+
+		<h2>Různé</h2>
+		<div class="gifts">
+			<div class="gift">
+				<img src="images/gifts/landcraft.jpg" alt="Landcraft vermuty" loading="lazy">
+				<a class="title" href="https://www.landcraft.cz/darkova-sada-vermuty/">Palírna Landcraft – dárková sada vermutů</a>
+				<div class="meta"><span class="who">pro oba</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<img src="images/gifts/alfabet.jpg" alt="Sáček na chleba" loading="lazy">
+				<a class="title" href="https://alfabet.coffee/collections/na-chleba/products/pytel-na-chleba?variant=38101382332607">Alfabet sáček na chleba</a>
+				<div class="meta"><span class="who">pro oba</span>·<span>pod 500 Kč</span></div>
+			</div>
+			<div class="gift">
+				<a class="title" href="https://www.runczech.com/cs/akce/birell-grand-prix-praha-10-km-2027/zavody/birell-grand-prix-praha-10-km">Startovné na závod (v obálce, 800Kč)</a>
+				<div class="meta"><span class="who">pro oba</span>·<span>500-1000 Kč</span></div>
+			</div>
+		</div>
+	</section>
+
+</body>
+
+</html>
