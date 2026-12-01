@@ -12,7 +12,7 @@ body {
 	--text_col: #4b4b4b;
 	--text_col_darker: #1a1a1a;
 	--text_col_lighter: #5c5c5c;
-    --link_col: #e2d3e3;
+    --link_col: #1f3a7a;
 	font-weight: bold;
 ;
 
@@ -105,11 +105,9 @@ p {
 }
 
 a {
-    color: var(--text_col);
-	background-color: var(--link_col);
-	padding: 0px 5px;
-	border-radius: 2px;
-	text-decoration: None;
+	color: var(--link_col);
+	text-decoration: underline;
+	text-underline-offset: 3px;
 }
 
 footer {
