@@ -81,10 +81,27 @@ const last30 = (log) => log.slice(-30);
 const fmt = (p) => p === null ? "–" : p + "%";
 const esc = (s) => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+// Stats live in stats.json via server.py when it's running; on a static host
+// (GitHub Pages) they fall back to this browser's localStorage.
+const LS_KEY = "minimal-pairs-stats";
+let SERVER = false;
+async function getStats() {
+  try {
+    const r = await fetch("api/stats", { cache: "no-store" });
+    if (r.ok && (r.headers.get("content-type") || "").includes("json")) { SERVER = true; return await r.json(); }
+  } catch (e) {}
+  SERVER = false;
+  return JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+}
+function saveResult(id, ok) {
+  if (!SERVER) { localStorage.setItem(LS_KEY, JSON.stringify(STATS)); return; }
+  fetch("api/result", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ contrast: id, ok }) }).catch(() => { $("#hint").textContent = "⚠ couldn't save result"; });
+}
+
 async function load() {
-  [CONTRASTS, AUDIO, STATS, CLEAN] = await Promise.all(
-    ["pairs.json", "audio.json", "api/stats", "clean.json"].map(u =>
-      fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))));
+  const get = (u) => fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  [CONTRASTS, AUDIO, CLEAN, STATS] = await Promise.all([get("pairs.json"), get("audio.json"), get("clean.json"), getStats()]);
   route();
 }
 
@@ -99,7 +116,7 @@ addEventListener("hashchange", route);
 
 /* ---------- index ---------- */
 async function index() {
-  STATS = await fetch("api/stats", { cache: "no-store" }).then(r => r.json());
+  STATS = await getStats();
   // weakest first: by last-30 rate ascending; untried at the top
   const rows = CONTRASTS.map(c => {
     const log = STATS[c.id] || "";
@@ -204,8 +221,7 @@ function trainer(c) {
     log += ok ? "T" : "F";
     STATS[c.id] = log;
     renderScore();
-    fetch("api/result", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contrast: c.id, ok }) }).catch(() => { $("#hint").textContent = "⚠ couldn't save result"; });
+    saveResult(c.id, ok);
     btns.forEach(b => b.classList.add("reveal"));
     btns[cur.target].classList.add("correct");
     if (!ok) btns[i].classList.add("wrong");
