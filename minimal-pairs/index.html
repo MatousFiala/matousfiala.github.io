@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Polish minimal pairs</title>
+<style>
+  :root {
+    --bg: #fafaf8; --fg: #1d1d1b; --muted: #6b6b66; --line: #e3e2dd; --card: #fff;
+    --ok: #2f8f4e; --bad: #c8412f; --none: #d6d5cf; --accent: #2c5fa8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ececea; --muted: #9a9a94; --line: #2e2e2b; --card: #1f1f1d;
+            --ok: #4cb36d; --bad: #e0634f; --none: #3a3a36; --accent: #7aa7e8; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-tap-highlight-color: transparent; }
+  main { max-width: 640px; margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom)); }
+  h1 { font-size: 1.25rem; margin: 4px 0 2px; }
+  .sub { color: var(--muted); font-size: .875rem; margin: 0 0 16px; }
+  kbd { font: 600 .75rem ui-monospace, monospace; border: 1px solid var(--line); border-bottom-width: 2px;
+        border-radius: 4px; padding: 0 5px; color: var(--muted); }
+
+  /* index */
+  .list { display: flex; flex-direction: column; gap: 8px; }
+  .row { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center;
+         background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+         text-decoration: none; color: inherit; }
+  .row:hover, .row:focus-visible { border-color: var(--accent); outline: none; }
+  .row .name { font-size: 1.2rem; font-weight: 650; }
+  .row .note { color: var(--muted); font-size: .8125rem; grid-column: 1; }
+  .row .rates { text-align: right; grid-row: 1 / span 2; grid-column: 2; font-variant-numeric: tabular-nums; }
+  .rates .big { font-size: 1.2rem; font-weight: 650; }
+  .rates .small { color: var(--muted); font-size: .75rem; }
+  .strip { grid-column: 1 / -1; display: flex; gap: 2px; margin-top: 6px; }
+  .strip i { flex: 1; height: 4px; border-radius: 1px; background: var(--none); }
+  .strip i.T { background: var(--ok); } .strip i.F { background: var(--bad); }
+
+  /* trainer */
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .back { color: var(--accent); text-decoration: none; font-size: .9375rem; padding: 6px 0; }
+  .score { color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; text-align: right; }
+  .stage { display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 6vh 0 0; }
+  .play { width: 96px; height: 96px; border-radius: 50%; border: 2px solid var(--line); background: var(--card);
+          color: var(--fg); font-size: 2rem; cursor: pointer; display: grid; place-items: center; }
+  .play:active { transform: scale(.96); }
+  .play.playing { border-color: var(--accent); }
+  .players { display: flex; align-items: center; gap: 16px; }
+  .other { height: 48px; padding: 0 16px; border-radius: 24px; border: 2px solid var(--line); background: var(--card);
+           color: var(--fg); font: 600 .9375rem system-ui, sans-serif; cursor: pointer; touch-action: manipulation; }
+  .other:active { transform: scale(.96); }
+  .other:disabled { opacity: .35; cursor: default; transform: none; }
+  .hint { color: var(--muted); font-size: .8125rem; text-align: center; min-height: 1.2em; }
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
+  .choice { border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--fg);
+            padding: 22px 8px 16px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px;
+            min-height: 132px; justify-content: center; font: inherit; touch-action: manipulation; }
+  .choice .w { font-size: clamp(1.5rem, 7vw, 2.1rem); font-weight: 650; }
+  .choice .g { color: var(--muted); font-size: .8125rem; visibility: hidden; }
+  .choice .ipa { font-size: 1rem; color: var(--accent); visibility: hidden; }
+  .choice.reveal .g, .choice.reveal .ipa { visibility: visible; }
+  .choice.correct { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--card)); }
+  .choice.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 12%, var(--card)); }
+  .next { width: 100%; padding: 14px; border-radius: 12px; border: 0; background: var(--accent); color: #fff;
+          font: 600 1rem system-ui, sans-serif; cursor: pointer; visibility: hidden; }
+  .next.show { visibility: visible; }
+  .src { color: var(--muted); font-size: .75rem; min-height: 1em; }
+  @media (max-height: 560px) { .stage { padding-top: 8px; gap: 12px; } .choice { min-height: 96px; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const app = $("#app");
+let CONTRASTS = [], AUDIO = {}, STATS = {}, CLEAN = {};
+
+const pct = (log) => log.length ? Math.round(100 * [...log].filter(c => c === "T").length / log.length) : null;
+const last30 = (log) => log.slice(-30);
+const fmt = (p) => p === null ? "–" : p + "%";
+const esc = (s) => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function load() {
+  [CONTRASTS, AUDIO, STATS, CLEAN] = await Promise.all(
+    ["pairs.json", "audio.json", "api/stats", "clean.json"].map(u =>
+      fetch(u, { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))));
+  route();
+}
+
+let cleanup = () => {};
+function route() {
+  cleanup(); cleanup = () => {};
+  const m = location.hash.match(/^#\/c\/(.+)$/);
+  const c = m && CONTRASTS.find(c => c.id === decodeURIComponent(m[1]));
+  c ? trainer(c) : index();
+}
+addEventListener("hashchange", route);
+
+/* ---------- index ---------- */
+async function index() {
+  STATS = await fetch("api/stats", { cache: "no-store" }).then(r => r.json());
+  // weakest first: by last-30 rate ascending; untried at the top
+  const rows = CONTRASTS.map(c => {
+    const log = STATS[c.id] || "";
+    return { c, log, all: pct(log), recent: pct(last30(log)) };
+  }).sort((a, b) => (a.recent ?? -1) - (b.recent ?? -1) || (a.all ?? -1) - (b.all ?? -1));
+  app.innerHTML = `
+    <h1>Polish minimal pairs</h1>
+    <p class="sub">Weakest first, by last 30. Inside a drill: <kbd>J</kbd> left · <kbd>K</kbd> right · <kbd>Space</kbd> replay · <kbd>L</kbd> other word · <kbd>Esc</kbd> back</p>
+    <div class="list">${rows.map(({ c, log, all, recent }) => {
+      const tail = last30(log).padStart(30, " ");
+      return `<a class="row" href="#/c/${encodeURIComponent(c.id)}">
+        <span class="name">${esc(c.label)}</span>
+        <span class="rates"><span class="big">${fmt(recent)}</span><br>
+          <span class="small">last 30 · all ${fmt(all)} (${log.length})</span></span>
+        <span class="note">${esc(c.note)}</span>
+        <span class="strip">${[...tail].map(ch => `<i class="${ch.trim()}"></i>`).join("")}</span>
+      </a>`;
+    }).join("")}</div>`;
+}
+
+/* ---------- trainer ---------- */
+function trainer(c) {
+  let log = STATS[c.id] || "", session = { n: 0, ok: 0 };
+  let cur = null, answered = false, audio = null, lastPairIdx = -1, timer = null;
+  // Usable pairs and their voices: only speakers who recorded BOTH words (otherwise the voice
+  // gives the answer away), and for contrasts checked by check_audio.py only the voices it passed.
+  const pairs = c.pairs.map(pair => {
+    const has = (w) => new Set((AUDIO[w] || []).map(f => f.speaker));
+    const a = has(pair[0][0]), b = has(pair[1][0]);
+    let speakers = [...a].filter(s => b.has(s));
+    const checked = CLEAN[c.id];
+    if (checked) speakers = speakers.filter(s => (checked[pair[0][0] + "|" + pair[1][0]] || []).includes(s));
+    return { pair, speakers };
+  }).filter(p => p.speakers.length);
+
+  app.innerHTML = `
+    <div class="top">
+      <a class="back" href="#/">← All <kbd>Esc</kbd></a>
+      <div class="score" id="score"></div>
+    </div>
+    <h1>${esc(c.label)}</h1>
+    <p class="sub">${esc(c.note)}</p>
+    <div class="stage">
+      <div class="players">
+        <button class="play" id="play" aria-label="Replay">▶</button>
+        <button class="other" id="other" title="Play the other word of the pair">▶ other <kbd>L</kbd></button>
+      </div>
+      <div class="hint" id="hint"><kbd>Space</kbd> replay</div>
+      <div class="choices">
+        <button class="choice" data-i="0"><span class="w"></span><span class="ipa"></span><span class="g"></span><kbd>J</kbd></button>
+        <button class="choice" data-i="1"><span class="w"></span><span class="ipa"></span><span class="g"></span><kbd>K</kbd></button>
+      </div>
+      <button class="next" id="next">Next <kbd style="color:#fff;border-color:#fff8">Enter</kbd></button>
+      <div class="src" id="src"></div>
+    </div>`;
+  const btns = [...app.querySelectorAll(".choice")];
+
+  function renderScore() {
+    $("#score").innerHTML = `session ${session.ok}/${session.n}<br>last 30 ${fmt(pct(last30(log)))}`;
+  }
+
+  function play(word, file) {
+    if (audio) audio.pause();
+    const list = (AUDIO[word] || []).filter(f => cur.speakers.includes(f.speaker));
+    const f = file || list[Math.floor(Math.random() * list.length)];
+    if (!f) { $("#hint").textContent = "no audio for " + word; return null; }
+    audio = new Audio("audio/" + encodeURIComponent(f.file));
+    $("#play").classList.add("playing");
+    audio.onended = audio.onerror = () => $("#play").classList.remove("playing");
+    audio.play().catch(() => { $("#play").classList.remove("playing"); $("#hint").innerHTML = "tap ▶ to play"; });
+    return f;
+  }
+
+  function next() {
+    clearTimeout(timer);
+    let pi;
+    if (!pairs.length) { $("#hint").textContent = "no clean recordings for this contrast yet"; return; }
+    do { pi = Math.floor(Math.random() * pairs.length); } while (pairs.length > 1 && pi === lastPairIdx);
+    lastPairIdx = pi;
+    const { pair, speakers } = pairs[pi], target = Math.random() < .5 ? 0 : 1;
+    answered = false;
+    btns.forEach((b, i) => {
+      b.className = "choice";
+      $(".w", b).textContent = pair[i][0];
+      $(".g", b).textContent = pair[i][1];
+      $(".ipa", b).textContent = pair[i][2] ? `/${pair[i][2]}/` : "";
+    });
+    $("#next").classList.remove("show");
+    $("#other").disabled = true;
+    $("#hint").innerHTML = "<kbd>Space</kbd> replay";
+    $("#src").textContent = "";
+    cur = { pair, speakers, target, file: null };
+    cur.file = play(pair[target][0]);
+  }
+
+  function answer(i) {
+    if (answered) { play(cur.pair[i][0], sameVoice(cur.pair[i][0])); return; }   // after answering: J/K compare both
+    answered = true;
+    $("#other").disabled = false;
+    const ok = i === cur.target;
+    session.n++; if (ok) session.ok++;
+    log += ok ? "T" : "F";
+    STATS[c.id] = log;
+    renderScore();
+    fetch("api/result", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contrast: c.id, ok }) }).catch(() => { $("#hint").textContent = "⚠ couldn't save result"; });
+    btns.forEach(b => b.classList.add("reveal"));
+    btns[cur.target].classList.add("correct");
+    if (!ok) btns[i].classList.add("wrong");
+    $("#src").textContent = cur.file ? `voice: ${cur.file.speaker}` : "";
+    // no auto-advance: compare with J/K/L, then Enter
+    $("#hint").innerHTML = "<kbd>J</kbd>/<kbd>K</kbd> or tap a word to compare";
+    $("#next").classList.add("show");
+  }
+
+  // blur after clicks so a later Space/Enter doesn't re-trigger the focused button
+  btns.forEach((b, i) => b.addEventListener("click", () => { b.blur(); answer(i); }));
+  $("#play").addEventListener("click", () => { $("#play").blur(); cur && play(cur.pair[cur.target][0], cur.file); });
+  const sameVoice = (word) => (AUDIO[word] || []).find(f => cur.file && f.speaker === cur.file.speaker);
+  // the non-target word, same speaker if that speaker recorded it too, so only the sound differs
+  function playOther() {
+    if (!cur || !answered) return;            // only after answering
+    clearTimeout(timer);                       // stop auto-advance so you can listen
+    $("#next").classList.add("show");
+    const word = cur.pair[1 - cur.target][0];
+    play(word, sameVoice(word));
+  }
+  $("#other").addEventListener("click", () => { $("#other").blur(); playOther(); });
+  $("#next").addEventListener("click", () => { $("#next").blur(); next(); });
+
+  const onKey = (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    if (k === "j") answer(0);
+    else if (k === "k") answer(1);
+    else if (k === "l") playOther();
+    else if (k === " " || k === "r") { e.preventDefault(); $("#play").click(); }
+    else if (k === "enter") { e.preventDefault(); if (answered) next(); }
+    else if (k === "escape") location.hash = "#/";
+    else return;
+  };
+  addEventListener("keydown", onKey);
+  cleanup = () => { removeEventListener("keydown", onKey); clearTimeout(timer); if (audio) audio.pause(); };
+
+  renderScore();
+  next();
+}
+
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+{
+ "sz-si": {
+  "wiesz|wieś": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "kasza|Kasia": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "proszę|prosię": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "kosz|koś": [
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "nosze|nosie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "kosze|kosie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "wsze|wsie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "szała|siała": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "pasze|pasie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "basza|Basia": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ]
+ },
+ "cz-ci": {
+  "płacz|płać": [
+   "Zofia (high-fast)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "lecz|leć": [
+   "pl-PL-ZofiaNeural"
+  ],
+  "czy|ci": [
+   "Pl",
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "miecz|mieć": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "wlecz|wleć": [
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "acza|acia": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ]
+ },
+ "zh-zi": {
+  "aża|azia": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "wieże|wiezie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "łże|łzie": [
+   "Zofia (high-fast)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "wożę|wozie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "łoże|łozie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "grożę|grozie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ]
+ },
+ "dzh-dzi": {
+  "adża|adzia": [
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "odżo|odzio": [
+   "Zofia (high-fast)",
+   "Zofia (slow)"
+  ],
+  "edże|edzie": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ],
+  "adżo|adzio": [
+   "Zofia (high-fast)",
+   "Zofia (low)",
+   "Zofia (slow)",
+   "pl-PL-ZofiaNeural"
+  ]
+ }
+}

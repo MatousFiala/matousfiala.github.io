@@ -1,0 +1,2940 @@
+{
+ "Kasia": [
+  {
+   "file": "Kasia__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "Kasia__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "Kasia__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "Kasia__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "Kasia__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "Kasia__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "aca": [
+  {
+   "file": "aca__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "aca__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "aca__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "aca__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "aca__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "acza": [
+  {
+   "file": "acza__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "acza__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "acza__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "acza__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "acza__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "adzia": [
+  {
+   "file": "adzia__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "adzia__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "adzia__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "adzia__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "adzia__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "adża": [
+  {
+   "file": "adża__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "adża__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "adża__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "adża__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "adża__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "aza": [
+  {
+   "file": "aza__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "aza__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "aza__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "aza__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "aza__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "aza__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "azia": [
+  {
+   "file": "azia__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "azia__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "azia__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "azia__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "azia__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "aża": [
+  {
+   "file": "aża__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "aża__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "aża__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "aża__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "aża__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "bal": [
+  {
+   "file": "bal__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "bal__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "bal__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "bal__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "bal__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "bal__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "bał": [
+  {
+   "file": "bał__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "bał__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "bał__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "bał__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "bał__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "bić": [
+  {
+   "file": "bić__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "bić__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "bić__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "bić__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "bić__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "bić__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "być": [
+  {
+   "file": "być__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "być__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "być__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "być__ll_Krokus.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Krokus"
+  },
+  {
+   "file": "być__ll_Matlin.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Matlin"
+  },
+  {
+   "file": "być__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "być__ll_Poemat.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Poemat"
+  },
+  {
+   "file": "być__ll_Jest_Spoczko.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Jest Spoczko"
+  },
+  {
+   "file": "być__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "być__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "być__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "ci": [
+  {
+   "file": "ci__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "ci__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "ci__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "ci__ll_Krokus.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Krokus"
+  },
+  {
+   "file": "ci__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "ci__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "ci__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "ci__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "czy": [
+  {
+   "file": "czy__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "czy__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "czy__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "czy__ll_Krokus.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Krokus"
+  },
+  {
+   "file": "czy__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "czy__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "czy__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "czy__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "gryz": [
+  {
+   "file": "gryz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "gryz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "gryz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "gryz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "gryz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "gryź": [
+  {
+   "file": "gryź__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "gryź__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "gryź__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "gryź__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "gryź__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kasza": [
+  {
+   "file": "kasza__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kasza__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kasza__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "kasza__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kasza__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kasza__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kawą": [
+  {
+   "file": "kawą__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kawą__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kawą__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kawą__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kawą__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kawę": [
+  {
+   "file": "kawę__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kawę__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kawę__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kawę__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kawę__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kos": [
+  {
+   "file": "kos__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kos__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kos__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "kos__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kos__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kos__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kosz": [
+  {
+   "file": "kosz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kosz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kosz__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "kosz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kosz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kosz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kot": [
+  {
+   "file": "kot__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kot__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kot__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "kot__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "kot__ll_Gower.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Gower"
+  },
+  {
+   "file": "kot__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kot__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kot__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kota": [
+  {
+   "file": "kota__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kota__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kota__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "kota__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kota__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kota__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "koś": [
+  {
+   "file": "koś__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "koś__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "koś__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "koś__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "koś__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kąt": [
+  {
+   "file": "kąt__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kąt__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kąt__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "kąt__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kąt__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kąt__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kąta": [
+  {
+   "file": "kąta__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kąta__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kąta__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kąta__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kąta__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "laska": [
+  {
+   "file": "laska__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "laska__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "laska__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "laska__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "laska__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "laska__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "lata": [
+  {
+   "file": "lata__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "lata__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "lata__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "lata__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "lata__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "lata__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "lecz": [
+  {
+   "file": "lecz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "lecz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "lecz__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "lecz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "lecz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "lecz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "leć": [
+  {
+   "file": "leć__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "leć__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "leć__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "leć__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "leć__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "mi": [
+  {
+   "file": "mi__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "mi__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "mi__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "mi__ll_Krokus.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Krokus"
+  },
+  {
+   "file": "mi__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "mi__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "mi__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "mi__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "my": [
+  {
+   "file": "my__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "my__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "my__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "my__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "my__ll_Gower.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Gower"
+  },
+  {
+   "file": "my__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "my__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "my__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "mąka": [
+  {
+   "file": "mąka__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "mąka__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "mąka__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "mąka__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "mąka__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "mąka__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "męka": [
+  {
+   "file": "męka__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "męka__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "męka__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "męka__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "męka__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "męka__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "nos": [
+  {
+   "file": "nos__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "nos__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "nos__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "nos__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "nos__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "nos__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "nosie": [
+  {
+   "file": "nosie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "nosie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "nosie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "nosie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "nosie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "nosze": [
+  {
+   "file": "nosze__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "nosze__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "nosze__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "nosze__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "nosze__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "nosze__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "noś": [
+  {
+   "file": "noś__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "noś__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "noś__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "noś__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "noś__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "odzio": [
+  {
+   "file": "odzio__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "odzio__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "odzio__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "odzio__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "odzio__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "odżo": [
+  {
+   "file": "odżo__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "odżo__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "odżo__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "odżo__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "odżo__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "ozio": [
+  {
+   "file": "ozio__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "ozio__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "ozio__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "ozio__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "ozio__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "ożo": [
+  {
+   "file": "ożo__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "ożo__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "ożo__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "ożo__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "ożo__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "pas": [
+  {
+   "file": "pas__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "pas__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "pas__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "pas__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "pas__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "pas__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "paś": [
+  {
+   "file": "paś__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "paś__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "paś__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "paś__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "paś__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "piszą": [
+  {
+   "file": "piszą__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "piszą__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "piszą__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "piszą__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "piszą__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "piszę": [
+  {
+   "file": "piszę__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "piszę__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "piszę__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "piszę__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "piszę__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "pił": [
+  {
+   "file": "pił__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "pił__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "pił__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "pił__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "pił__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "prosię": [
+  {
+   "file": "prosię__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "prosię__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "prosię__ll_Poemat.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Poemat"
+  },
+  {
+   "file": "prosię__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "prosię__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "prosię__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "proszę": [
+  {
+   "file": "proszę__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "proszę__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "proszę__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "proszę__ll_Krokus.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Krokus"
+  },
+  {
+   "file": "proszę__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "proszę__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "proszę__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "pył": [
+  {
+   "file": "pył__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "pył__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "pył__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "pył__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "pył__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "pył__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "płacz": [
+  {
+   "file": "płacz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "płacz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "płacz__ll_Poemat.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Poemat"
+  },
+  {
+   "file": "płacz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "płacz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "płacz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "płaczą": [
+  {
+   "file": "płaczą__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "płaczą__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "płaczą__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "płaczą__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "płaczą__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "płacą": [
+  {
+   "file": "płacą__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "płacą__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "płacą__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "płacą__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "płacą__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "płać": [
+  {
+   "file": "płać__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "płać__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "płać__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "płać__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "płać__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "robią": [
+  {
+   "file": "robią__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "robią__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "robią__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "robią__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "robią__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "robię": [
+  {
+   "file": "robię__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "robię__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "robię__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "robię__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "robię__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "uziu": [
+  {
+   "file": "uziu__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "uziu__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "uziu__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "uziu__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "uziu__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "użu": [
+  {
+   "file": "użu__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "użu__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "użu__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "użu__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "użu__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wiesz": [
+  {
+   "file": "wiesz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wiesz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wiesz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wiesz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wiesz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wieś": [
+  {
+   "file": "wieś__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wieś__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wieś__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "wieś__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wieś__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wieś__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "woź": [
+  {
+   "file": "woź__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "woź__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "woź__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "woź__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "woź__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wóz": [
+  {
+   "file": "wóz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wóz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wóz__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "wóz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wóz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wóz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "łaska": [
+  {
+   "file": "łaska__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "łaska__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "łaska__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "łaska__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "łaska__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "łaska__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "łata": [
+  {
+   "file": "łata__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "łata__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "łata__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "łata__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "łata__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "łata__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "Basia": [
+  {
+   "file": "Basia__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "Basia__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "Basia__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "Basia__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "Basia__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "Basia__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "acia": [
+  {
+   "file": "acia__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "acia__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "acia__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "acia__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "acia__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "adzio": [
+  {
+   "file": "adzio__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "adzio__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "adzio__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "adzio__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "adzio__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "adżo": [
+  {
+   "file": "adżo__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "adżo__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "adżo__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "adżo__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "adżo__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "basza": [
+  {
+   "file": "basza__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "basza__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "basza__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "basza__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "basza__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "basza__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "edzie": [
+  {
+   "file": "edzie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "edzie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "edzie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "edzie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "edzie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "edże": [
+  {
+   "file": "edże__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "edże__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "edże__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "edże__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "edże__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "grozie": [
+  {
+   "file": "grozie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "grozie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "grozie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "grozie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "grozie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "grożę": [
+  {
+   "file": "grożę__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "grożę__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "grożę__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "grożę__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "grożę__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kosie": [
+  {
+   "file": "kosie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kosie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kosie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kosie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kosie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "kosze": [
+  {
+   "file": "kosze__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "kosze__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "kosze__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "kosze__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "kosze__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "miecz": [
+  {
+   "file": "miecz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "miecz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "miecz__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "miecz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "miecz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "miecz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "mieć": [
+  {
+   "file": "mieć__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "mieć__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "mieć__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "mieć__ll_Olaf.wav",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Olaf"
+  },
+  {
+   "file": "mieć__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "mieć__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "mieć__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "ocio": [
+  {
+   "file": "ocio__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "ocio__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "ocio__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "ocio__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "ocio__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "oczo": [
+  {
+   "file": "oczo__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "oczo__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "oczo__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "oczo__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "oczo__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "pasie": [
+  {
+   "file": "pasie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "pasie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "pasie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "pasie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "pasie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "pasze": [
+  {
+   "file": "pasze__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "pasze__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "pasze__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "pasze__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "pasze__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "siała": [
+  {
+   "file": "siała__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "siała__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "siała__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "siała__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "siała__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "szała": [
+  {
+   "file": "szała__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "szała__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "szała__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "szała__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "szała__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "uciu": [
+  {
+   "file": "uciu__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "uciu__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "uciu__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "uciu__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "uciu__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "uczu": [
+  {
+   "file": "uczu__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "uczu__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "uczu__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "uczu__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "uczu__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "udziu": [
+  {
+   "file": "udziu__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "udziu__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "udziu__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "udziu__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "udziu__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "udżu": [
+  {
+   "file": "udżu__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "udżu__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "udżu__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "udżu__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "udżu__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wiezie": [
+  {
+   "file": "wiezie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wiezie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wiezie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wiezie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wiezie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wieże": [
+  {
+   "file": "wieże__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wieże__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wieże__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wieże__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wieże__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wlecz": [
+  {
+   "file": "wlecz__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wlecz__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wlecz__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wlecz__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wlecz__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wleć": [
+  {
+   "file": "wleć__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wleć__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wleć__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wleć__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wleć__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wozie": [
+  {
+   "file": "wozie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wozie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wozie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wozie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wozie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wożę": [
+  {
+   "file": "wożę__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wożę__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wożę__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wożę__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wożę__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wsie": [
+  {
+   "file": "wsie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wsie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wsie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wsie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wsie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "wsze": [
+  {
+   "file": "wsze__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "wsze__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "wsze__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "wsze__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "wsze__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "łozie": [
+  {
+   "file": "łozie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "łozie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "łozie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "łozie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "łozie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "łoże": [
+  {
+   "file": "łoże__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "łoże__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "łoże__ll_Pl.ogg",
+   "source": "Wikimedia Commons (CC BY-SA)",
+   "speaker": "Pl"
+  },
+  {
+   "file": "łoże__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "łoże__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "łoże__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "łzie": [
+  {
+   "file": "łzie__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "łzie__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "łzie__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "łzie__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "łzie__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ],
+ "łże": [
+  {
+   "file": "łże__MarekNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-MarekNeural"
+  },
+  {
+   "file": "łże__ZofiaNeural.mp3",
+   "source": "TTS",
+   "speaker": "pl-PL-ZofiaNeural"
+  },
+  {
+   "file": "łże__Zofia-slow.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (slow)"
+  },
+  {
+   "file": "łże__Zofia-low.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (low)"
+  },
+  {
+   "file": "łże__Zofia-high-fast.mp3",
+   "source": "TTS",
+   "speaker": "Zofia (high-fast)"
+  }
+ ]
+}

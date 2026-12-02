@@ -1,0 +1,70 @@
+[
+  {"id": "sz-si", "label": "sz – ś", "note": "retroflex vs alveolo-palatal fricative", "pairs": [
+    [["wiesz", "you know", "vjɛʂ"], ["wieś", "village", "vjɛɕ"]],
+    [["kasza", "groats", "ˈka.ʂa"], ["Kasia", "Kasia (name)", "ˈka.ɕa"]],
+    [["proszę", "please", "ˈprɔ.ʂɛ"], ["prosię", "piglet", "ˈprɔ.ɕɛ"]],
+    [["kosz", "basket", "kɔʂ"], ["koś", "mow!", "kɔɕ"]],
+    [["nosze", "stretcher", "ˈnɔ.ʂɛ"], ["nosie", "in the nose", "ˈnɔ.ɕɛ"]],
+    [["kosze", "baskets", "ˈkɔ.ʂɛ"], ["kosie", "on the scythe", "ˈkɔ.ɕɛ"]],
+    [["wsze", "lice", "fʂɛ"], ["wsie", "villages", "fɕɛ"]],
+    [["szała", "frenzy (gen)", "ˈʂa.wa"], ["siała", "she sowed", "ˈɕa.wa"]],
+    [["pasze", "fodders", "ˈpa.ʂɛ"], ["pasie", "on the belt", "ˈpa.ɕɛ"]],
+    [["basza", "pasha", "ˈba.ʂa"], ["Basia", "Basia (name)", "ˈba.ɕa"]]
+  ]},
+  {"id": "cz-ci", "label": "cz – ć", "note": "retroflex vs alveolo-palatal affricate", "pairs": [
+    [["płacz", "crying", "pwat͡ʂ"], ["płać", "pay!", "pwat͡ɕ"]],
+    [["lecz", "but / heal!", "lɛt͡ʂ"], ["leć", "fly!", "lɛt͡ɕ"]],
+    [["czy", "whether", "t͡ʂɨ"], ["ci", "to you / these", "t͡ɕi"]],
+    [["miecz", "sword", "mjɛt͡ʂ"], ["mieć", "to have", "mjɛt͡ɕ"]],
+    [["wlecz", "drag!", "vlɛt͡ʂ"], ["wleć", "fly in!", "vlɛt͡ɕ"]],
+    [["acza", "(syllable)", "ˈa.t͡ʂa"], ["acia", "(syllable)", "ˈa.t͡ɕa"]]
+  ]},
+  {"id": "s-si", "label": "s – ś", "note": "dental vs alveolo-palatal", "pairs": [
+    [["nos", "nose", "nɔs"], ["noś", "wear!", "nɔɕ"]],
+    [["pas", "belt", "pas"], ["paś", "graze!", "paɕ"]],
+    [["kos", "blackbird", "kɔs"], ["koś", "mow!", "kɔɕ"]]
+  ]},
+  {"id": "z-zi", "label": "z – ź", "note": "dental vs alveolo-palatal (voiced)", "pairs": [
+    [["wóz", "cart", "vus"], ["woź", "carry!", "vɔɕ"]],
+    [["gryz", "a bite", "ɡrɨs"], ["gryź", "bite!", "ɡrɨɕ"]],
+    [["aza", "(syllable)", "ˈa.za"], ["azia", "(syllable)", "ˈa.ʑa"]]
+  ]},
+  {"id": "c-cz", "label": "c – cz", "note": "dental vs retroflex affricate", "pairs": [
+    [["płacą", "they pay", "ˈpwa.t͡sɔ̃"], ["płaczą", "they cry", "ˈpwa.t͡ʂɔ̃"]],
+    [["aca", "(syllable)", "ˈa.t͡sa"], ["acza", "(syllable)", "ˈa.t͡ʂa"]]
+  ]},
+  {"id": "zh-zi", "label": "ż – ź", "note": "retroflex vs alveolo-palatal (voiced)", "pairs": [
+    [["aża", "(syllable)", "ˈa.ʐa"], ["azia", "(syllable)", "ˈa.ʑa"]],
+    [["wieże", "towers", "ˈvjɛ.ʐɛ"], ["wiezie", "he's carrying", "ˈvjɛ.ʑɛ"]],
+    [["łże", "he lies", "wʐɛ"], ["łzie", "in the tear", "wʑɛ"]],
+    [["wożę", "I carry (by vehicle)", "ˈvɔ.ʐɛ"], ["wozie", "in the cart", "ˈvɔ.ʑɛ"]],
+    [["łoże", "bed (bedstead)", "ˈwɔ.ʐɛ"], ["łozie", "in the willow", "ˈwɔ.ʑɛ"]],
+    [["grożę", "I threaten", "ˈɡrɔ.ʐɛ"], ["grozie", "in terror", "ˈɡrɔ.ʑɛ"]]
+  ]},
+  {"id": "dzh-dzi", "label": "dż – dź", "note": "retroflex vs alveolo-palatal voiced affricate, syllables", "pairs": [
+    [["adża", "(syllable)", "ˈa.d͡ʐa"], ["adzia", "(syllable)", "ˈa.d͡ʑa"]],
+    [["odżo", "(syllable)", "ˈɔ.d͡ʐɔ"], ["odzio", "(syllable)", "ˈɔ.d͡ʑɔ"]],
+    [["edże", "(syllable)", "ˈɛ.d͡ʐɛ"], ["edzie", "(syllable)", "ˈɛ.d͡ʑɛ"]],
+    [["adżo", "(syllable)", "ˈa.d͡ʐɔ"], ["adzio", "(syllable)", "ˈa.d͡ʑɔ"]]
+  ]},
+  {"id": "y-i", "label": "y – i", "note": "Czech merges these; Polish doesn't", "pairs": [
+    [["my", "we", "mɨ"], ["mi", "to me", "mi"]],
+    [["być", "to be", "bɨt͡ɕ"], ["bić", "to beat", "bit͡ɕ"]],
+    [["pył", "dust", "pɨw"], ["pił", "he drank", "piw"]]
+  ]},
+  {"id": "a-e-nasal", "label": "ą – ę", "note": "endings: 3rd pl vs 1st sg, instr vs acc", "pairs": [
+    [["mąka", "flour", "ˈmɔŋ.ka"], ["męka", "torment", "ˈmɛŋ.ka"]],
+    [["piszą", "they write", "ˈpi.ʂɔ̃"], ["piszę", "I write", "ˈpi.ʂɛ"]],
+    [["robią", "they do", "ˈrɔ.bjɔ̃"], ["robię", "I do", "ˈrɔ.bjɛ"]],
+    [["kawą", "with coffee", "ˈka.vɔ̃"], ["kawę", "coffee (acc)", "ˈka.vɛ"]]
+  ]},
+  {"id": "a-o", "label": "ą – o", "note": "nasal vs plain vowel", "pairs": [
+    [["kąt", "corner", "kɔnt"], ["kot", "cat", "kɔt"]],
+    [["kąta", "corner (gen)", "ˈkɔn.ta"], ["kota", "cat (gen)", "ˈkɔ.ta"]]
+  ]},
+  {"id": "l-w", "label": "l – ł", "note": "ł is English w", "pairs": [
+    [["lata", "years", "ˈla.ta"], ["łata", "patch", "ˈwa.ta"]],
+    [["laska", "cane / girl", "ˈlas.ka"], ["łaska", "grace", "ˈwas.ka"]],
+    [["bal", "ball (dance)", "bal"], ["bał", "he feared", "baw"]]
+  ]}
+]
