@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vánoční cukroví a pečivo</title>
+<style>
+:root{--ink:#2b2420;--muted:#7a6e66;--accent:#9b2c2c;--good:#2f7a3b;--paper:#fbf8f3;--card:#fff;--line:#e6ddd2;--soft:#f3ece2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{font:17px/1.6 Georgia,"Iowan Old Style",serif;color:var(--ink);background:var(--paper);margin:0}
+.wrap{max-width:72rem;margin:0 auto;padding:2rem 1.25rem 5rem;display:grid;grid-template-columns:19rem 1fr;gap:2.5rem;align-items:start}
+header{grid-column:1/-1;text-align:center}
+header h1{font-size:2.4rem;margin:.1em 0;color:var(--accent)}
+header p{margin:0;color:var(--muted);font-style:italic}
+aside{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+aside h2{font-size:1.15rem;color:var(--accent);margin:0 0 .6rem}
+input[type=search]{width:100%;font:inherit;font-size:.95rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:.7rem 0}
+.chip{font:inherit;font-size:.78rem;padding:.2rem .6rem;border:1px solid var(--line);border-radius:99px;background:var(--paper);color:var(--ink);cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+#toc{list-style:none;margin:.4rem 0 0;padding:0;font-size:.9rem}
+#toc li{display:flex;gap:.5rem;align-items:baseline;padding:.12rem 0}
+#toc a{color:var(--ink);text-decoration:none;flex:1}
+#toc a:hover{color:var(--accent);text-decoration:underline}
+#toc .s{font:600 .72rem/1 system-ui,sans-serif;min-width:1.8rem;text-align:center;padding:.18rem .3rem;border-radius:6px;background:var(--soft);color:var(--muted)}
+#toc .s.pos{background:#e3f1e5;color:var(--good)}#toc .s.neg{background:#f6e1e1;color:var(--accent)}
+#toc li.down a{color:var(--muted)}
+.count{color:var(--muted);font-size:.8rem;margin-top:.6rem}
+.reset{font:inherit;font-size:.78rem;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:0}
+main{min-width:0}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.3rem 1.6rem 1rem;margin-bottom:1.4rem}
+article.down{opacity:.6}
+.head{display:flex;gap:1rem;align-items:flex-start}
+.head h3{font-size:1.4rem;margin:0;flex:1;line-height:1.25}
+.cat{font:600 .72rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:.35rem}
+.vote{display:flex;flex-direction:column;align-items:center;font:600 .95rem/1 system-ui,sans-serif;color:var(--muted);user-select:none}
+.vote button{font-size:1rem;width:2.1rem;height:1.7rem;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:7px;cursor:pointer;line-height:1}
+.vote button:hover{border-color:var(--ink);color:var(--ink)}
+.vote .up.on{background:var(--good);border-color:var(--good);color:#fff}
+.vote .dn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.vote span{padding:.3rem 0}
+.meta{color:var(--muted);font-style:italic;margin:.4rem 0 0}
+.flag{display:inline-block;font:600 .75rem/1.3 system-ui,sans-serif;background:#fdf1d8;color:#8a5a00;border-radius:6px;padding:.15rem .5rem;margin-top:.4rem}
+.intro{font-style:italic;color:#5a4f48;border-left:3px solid var(--line);padding-left:.9rem;margin:.9rem 0}
+h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:1.1rem 0 .3rem;font-family:system-ui,sans-serif}
+ul,ol{padding-left:1.4rem;margin:.2rem 0}li{margin:.12em 0}ol li{margin:.45em 0}
+.tip{margin:1rem 0 .4rem;padding:.55rem .9rem;background:var(--soft);border-left:4px solid #c9a96e;border-radius:0 8px 8px 0}
+.note{color:var(--muted);font-size:.92rem;font-style:italic}
+.src{font-size:.78rem;color:var(--muted);margin-top:1rem;border-top:1px dashed var(--line);padding-top:.5rem}
+.src a{color:var(--muted)}
+@media (max-width:860px){.wrap{grid-template-columns:1fr}aside{position:static;max-height:none}}
+@media print{aside,.vote{display:none}.wrap{display:block}article{break-inside:avoid;border:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Vánoční cukroví a pečivo</h1>
+    <p>Přepis receptů z výstřižků, knih a rodinného sešitu · hlasujte ▲▼, oblíbené se řadí nahoru</p>
+  </header>
+  <aside>
+    <h2>Obsah</h2>
+    <input type="search" id="q" placeholder="Hledat recept nebo surovinu…">
+    <div class="chips" id="chips"></div>
+    <ol id="toc"></ol>
+    <div class="count"><span id="count"></span> · <button class="reset" id="reset">smazat hlasy</button></div>
+  </aside>
+  <main id="list"><p>Načítám recepty…</p></main>
+</div>
+<script>
+const KEY = 'recepty-votes-v1';
+let votes = JSON.parse(localStorage.getItem(KEY) || '{}');
+let data, cat = null, query = '';
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+function score(id) { return votes[id] || 0; }
+function save() { localStorage.setItem(KEY, JSON.stringify(votes)); }
+
+function card(r) {
+  const v = score(r.id);
+  const ing = (r.ingredients || []).map(g =>
+    (g.heading ? `<h4>${esc(g.heading)}</h4>` : '<h4>Suroviny</h4>') +
+    `<ul>${g.items.map(i => `<li>${md(i)}</li>`).join('')}</ul>`).join('');
+  const steps = r.steps ? `<h4>Postup</h4><ol>${r.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>`
+              : r.method ? `<h4>Postup</h4><p>${md(r.method)}</p>` : '';
+  const photos = (r.photos || []).map(p => `<a href="${encodeURI(p)}" target="_blank">${esc(p.split('/').pop())}</a>`).join(', ');
+  return `<article id="${r.id}" class="${v < 0 ? 'down' : ''}">
+    <div class="head">
+      <div style="flex:1">
+        <div class="cat">${esc(r.category)}</div>
+        <h3>${esc(r.title)}</h3>
+        ${r.meta ? `<p class="meta">${md(r.meta)}</p>` : ''}
+        ${r.flag ? `<span class="flag">${esc(r.flag)}</span>` : ''}
+      </div>
+      <div class="vote" data-id="${r.id}">
+        <button class="up ${v > 0 ? 'on' : ''}" data-v="1" title="Chutná mi" aria-label="Hlasovat pro">▲</button>
+        <span>${v > 0 ? '+1' : v < 0 ? '−1' : '0'}</span>
+        <button class="dn ${v < 0 ? 'on' : ''}" data-v="-1" title="Nechutná mi" aria-label="Hlasovat proti">▼</button>
+      </div>
+    </div>
+    ${(r.intro || []).map(t => `<p class="intro">${md(t)}</p>`).join('')}
+    ${ing}${steps}
+    ${(r.tips || []).map(t => `<div class="tip"><strong>Tip:</strong> ${md(t)}</div>`).join('')}
+    ${(r.notes || []).map(t => `<p class="note">${md(t)}</p>`).join('')}
+    <div class="src">${r.source ? esc(r.source) + ' · ' : ''}${photos ? 'Foto: ' + photos : ''}</div>
+  </article>`;
+}
+
+function render() {
+  const q = norm(query.trim());
+  const shown = data.recipes
+    .map((r, i) => ({r, i}))
+    .filter(({r}) => !cat || r.category === cat)
+    .filter(({r}) => !q || r._text.includes(q))
+    .sort((a, b) => score(b.r.id) - score(a.r.id) || a.i - b.i)
+    .map(x => x.r);
+  $('#list').innerHTML = shown.length ? shown.map(card).join('') : '<p>Nic nenalezeno.</p>';
+  $('#toc').innerHTML = shown.map(r => {
+    const v = score(r.id);
+    return `<li class="${v < 0 ? 'down' : ''}"><span class="s ${v > 0 ? 'pos' : v < 0 ? 'neg' : ''}">${v > 0 ? '▲' : v < 0 ? '▼' : '·'}</span><a href="#${r.id}">${esc(r.title)}</a></li>`;
+  }).join('');
+  const up = Object.values(votes).filter(v => v > 0).length, dn = Object.values(votes).filter(v => v < 0).length;
+  $('#count').textContent = `${shown.length} z ${data.recipes.length} receptů · ▲ ${up} · ▼ ${dn}`;
+}
+
+function chips() {
+  const all = [null, ...data.categories];
+  $('#chips').innerHTML = all.map(c => `<button class="chip ${c === cat ? 'on' : ''}" data-c="${c ? esc(c) : ''}">${c ? esc(c) : 'Vše'}</button>`).join('');
+}
+
+$('#list').addEventListener('click', e => {
+  const b = e.target.closest('.vote button'); if (!b) return;
+  const id = b.parentElement.dataset.id, v = +b.dataset.v;
+  if (votes[id] === v) delete votes[id]; else votes[id] = v;
+  save(); render();
+  document.getElementById(id)?.scrollIntoView({block: 'nearest'});
+});
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  cat = b.dataset.c || null; chips(); render();
+});
+$('#q').addEventListener('input', e => { query = e.target.value; render(); });
+$('#reset').addEventListener('click', () => { if (Object.keys(votes).length) { votes = {}; save(); render(); } });
+
+fetch('recipes.json').then(r => r.json()).then(d => {
+  data = d;
+  for (const r of data.recipes) r._text = norm(JSON.stringify([r.title, r.ingredients, r.category]));
+  chips(); render();
+  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+}).catch(err => {
+  $('#list').innerHTML = `<p>Nepodařilo se načíst <code>recipes.json</code> (${esc(err.message)}). Otevřete stránku přes webový server, ne jako soubor.</p>`;
+});
+</script>
+</body>
+</html>
