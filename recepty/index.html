@@ -26,6 +26,10 @@ input[type=search]{width:100%;font:inherit;font-size:.95rem;padding:.45rem .7rem
 #toc .s{font:600 .72rem/1 system-ui,sans-serif;min-width:1.8rem;text-align:center;padding:.18rem .3rem;border-radius:6px;background:var(--soft);color:var(--muted)}
 #toc .s.pos{background:#e3f1e5;color:var(--good)}#toc .s.neg{background:#f6e1e1;color:var(--accent)}
 #toc li.down a{color:var(--muted)}
+.mult{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem;margin:.2rem 0 .7rem;font-size:.85rem;color:var(--muted)}
+.mult input{width:3.6rem;font:inherit;padding:.15rem .3rem;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+.sc{background:#fdf1d8;border-radius:4px;padding:0 .15em}
+.scnote{font:600 .75rem/1.3 system-ui,sans-serif;color:#8a5a00;margin:.2rem 0 0}
 .count{color:var(--muted);font-size:.8rem;margin-top:.6rem}
 .reset{font:inherit;font-size:.78rem;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:0}
 main{min-width:0}
@@ -49,8 +53,18 @@ ul,ol{padding-left:1.4rem;margin:.2rem 0}li{margin:.12em 0}ol li{margin:.45em 0}
 .note{color:var(--muted);font-size:.92rem;font-style:italic}
 .src{font-size:.78rem;color:var(--muted);margin-top:1rem;border-top:1px dashed var(--line);padding-top:.5rem}
 .src a{color:var(--muted)}
+.comments{margin-top:1rem;border-top:1px dashed var(--line);padding-top:.6rem}
+.comments h4{margin-top:.2rem}
+.comments ul{list-style:none;padding:0;margin:.3rem 0}
+.comments li{margin:.5rem 0;padding:.45rem .8rem;background:var(--soft);border-radius:8px;font-size:.95rem}
+.comments .who{font:600 .78rem/1.4 system-ui,sans-serif;color:var(--muted)}
+.comments .txt{white-space:pre-line}
+.cform{display:grid;gap:.4rem;margin-top:.5rem}
+.cform input,.cform textarea{font:inherit;font-size:.92rem;padding:.4rem .6rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);width:100%}
+.cform textarea{min-height:4rem;resize:vertical}
+.cform button{justify-self:start;font:600 .85rem system-ui,sans-serif;padding:.4rem .9rem;border:0;border-radius:8px;background:var(--accent);color:#fff;cursor:pointer}
 @media (max-width:860px){.wrap{grid-template-columns:1fr}aside{position:static;max-height:none}}
-@media print{aside,.vote{display:none}.wrap{display:block}article{break-inside:avoid;border:0}}
+@media print{aside,.vote,.cform{display:none}.wrap{display:block}article{break-inside:avoid;border:0}}
 </style>
 </head>
 <body>
@@ -63,6 +77,10 @@ ul,ol{padding-left:1.4rem;margin:.2rem 0}li{margin:.12em 0}ol li{margin:.45em 0}
     <h2>Obsah</h2>
     <input type="search" id="q" placeholder="Hledat recept nebo surovinu…">
     <div class="chips" id="chips"></div>
+    <div class="mult" id="mult">Množství ×
+      <button class="chip" data-m="0.5">½</button><button class="chip" data-m="1">1</button><button class="chip" data-m="1.5">1½</button><button class="chip" data-m="2">2</button><button class="chip" data-m="3">3</button>
+      <input type="number" id="mult-in" min="0.1" step="0.1" aria-label="Vlastní násobek">
+    </div>
     <ol id="toc"></ol>
     <div class="count"><span id="count"></span> · <button class="reset" id="reset">smazat hlasy</button></div>
   </aside>
@@ -70,6 +88,28 @@ ul,ol{padding-left:1.4rem;margin:.2rem 0}li{margin:.12em 0}ol li{margin:.45em 0}
 </div>
 <script>
 const KEY = 'recepty-votes-v1';
+// Comments live in comments.md and can only be added through the local server (serve.py).
+const LOCAL = ['localhost', '127.0.0.1', '::1', '[::1]'].includes(location.hostname);
+let comments = {};
+const MKEY = 'recepty-mult-v1';
+let mult = +localStorage.getItem(MKEY) || 1;
+const FRAC = {'½': .5, '¼': .25, '¾': .75, '⅓': 1/3, '⅔': 2/3};
+// A quantity: "1/2", "25", "1,5", "1½", "½" — but not "100%" and not part of a longer number.
+const NUM = /(?<![\d\/.,])(\d+\/\d+|\d+(?:[.,]\d+)?(?:\s?[½¼¾⅓⅔])?|[½¼¾⅓⅔])(?!\s?%|[\d\/½¼¾⅓⅔]|[.,]\d)/g;
+function parseNum(t) {
+  if (t.includes('/')) { const [a, b] = t.split('/'); return a / b; }
+  const f = t.match(/[½¼¾⅓⅔]/);
+  return (parseFloat(t.replace(',', '.')) || 0) + (f ? FRAC[f[0]] : 0);
+}
+function fmtNum(x) {
+  if (x >= 10) return String(Math.round(x));
+  const w = Math.floor(x), r = x - w;
+  for (const [g, v] of [['', 0], ['⅛', .125], ['¼', .25], ['⅓', 1/3], ['½', .5], ['⅔', 2/3], ['¾', .75], ['', 1]])
+    if (Math.abs(r - v) < .04) return (v === 1 ? String(w + 1) : (w || !g ? String(w) : '') + g) || '0';
+  return String(Math.round(x * 10) / 10).replace('.', ',');
+}
+// Scales quantities in already-rendered ingredient HTML (md() output contains no other digits).
+const scale = html => mult === 1 ? html : html.replace(NUM, t => `<span class="sc" title="původně ${t}">${fmtNum(parseNum(t) * mult)}</span>`);
 let votes = JSON.parse(localStorage.getItem(KEY) || '{}');
 let data, cat = null, query = '';
 const $ = s => document.querySelector(s);
@@ -80,11 +120,36 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 function score(id) { return votes[id] || 0; }
 function save() { localStorage.setItem(KEY, JSON.stringify(votes)); }
 
+function parseComments(text) {
+  const out = {}; let id = null, cur = null;
+  for (const line of text.split('\n')) {
+    let m;
+    if ((m = line.match(/^## +(\S+)/))) { id = m[1]; cur = null; out[id] = out[id] || []; }
+    else if (id && (m = line.match(/^- \*\*(.+?)\*\* · (\S+) — (.*)$/))) out[id].push(cur = {name: m[1], date: m[2], text: m[3]});
+    else if (cur && /^  \S/.test(line)) cur.text += '\n' + line.slice(2);
+    else if (!line.trim()) cur = null;
+  }
+  return out;
+}
+
+function commentBlock(r) {
+  const list = comments[r.id] || [];
+  if (!list.length && !LOCAL) return '';
+  const items = list.map(c => `<li><div class="who">${esc(c.name)} · ${esc(c.date)}</div><div class="txt">${esc(c.text)}</div></li>`).join('');
+  const form = LOCAL ? `<form class="cform" data-id="${r.id}">
+      <input name="author" placeholder="Jméno" maxlength="60">
+      <textarea name="text" placeholder="Komentář…" required></textarea>
+      <button>Přidat komentář</button>
+    </form>` : '';
+  return `<div class="comments"><h4>Komentáře${list.length ? ' (' + list.length + ')' : ''}</h4>${items ? `<ul>${items}</ul>` : ''}${form}</div>`;
+}
+
 function card(r) {
   const v = score(r.id);
   const ing = (r.ingredients || []).map(g =>
     (g.heading ? `<h4>${esc(g.heading)}</h4>` : '<h4>Suroviny</h4>') +
-    `<ul>${g.items.map(i => `<li>${md(i)}</li>`).join('')}</ul>`).join('');
+    `<ul>${g.items.map(i => `<li>${scale(md(i))}</li>`).join('')}</ul>`).join('') +
+    (mult !== 1 && r.ingredients?.length ? `<p class="scnote">Suroviny × ${fmtNum(mult)} — množství v postupu nejsou přepočítána.</p>` : '');
   const steps = r.steps ? `<h4>Postup</h4><ol>${r.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>`
               : r.method ? `<h4>Postup</h4><p>${md(r.method)}</p>` : '';
   const photos = (r.photos || []).map(p => `<a href="${encodeURI(p)}" target="_blank">${esc(p.split('/').pop())}</a>`).join(', ');
@@ -106,6 +171,7 @@ function card(r) {
     ${ing}${steps}
     ${(r.tips || []).map(t => `<div class="tip"><strong>Tip:</strong> ${md(t)}</div>`).join('')}
     ${(r.notes || []).map(t => `<p class="note">${md(t)}</p>`).join('')}
+    ${commentBlock(r)}
     <div class="src">${r.source ? esc(r.source) + ' · ' : ''}${photos ? 'Foto: ' + photos : ''}</div>
   </article>`;
 }
@@ -139,6 +205,37 @@ $('#list').addEventListener('click', e => {
   save(); render();
   document.getElementById(id)?.scrollIntoView({block: 'nearest'});
 });
+$('#list').addEventListener('submit', async e => {
+  const f = e.target.closest('.cform'); if (!f) return;
+  e.preventDefault();
+  const text = f.text.value.trim(); if (!text) return;
+  const password = prompt('Heslo pro přidání komentáře:');
+  if (password === null) return;
+  if (password !== 'ratiborice') { alert('Špatné heslo.'); return; }
+  const id = f.dataset.id;
+  try {
+    const res = await fetch('comments', {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({id, name: f.author.value.trim(), text, password})});
+    const out = await res.json().catch(() => ({message: res.statusText}));
+    if (!res.ok) throw new Error(out.message);
+    await loadComments(); render();
+    document.getElementById(id)?.scrollIntoView({block: 'nearest'});
+  } catch (err) {
+    alert('Komentář se nepodařilo uložit (' + err.message + '). Běží serve.py?');
+  }
+});
+function setMult(m) {
+  mult = m > 0 && isFinite(m) ? m : 1;
+  localStorage.setItem(MKEY, mult);
+  for (const b of document.querySelectorAll('#mult .chip')) b.classList.toggle('on', +b.dataset.m === mult);
+  if (+$('#mult-in').value !== mult) $('#mult-in').value = mult;
+}
+$('#mult').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  setMult(+b.dataset.m); render();
+});
+$('#mult-in').addEventListener('input', e => { if (+e.target.value > 0) { setMult(+e.target.value); render(); } });
+setMult(mult);
 $('#chips').addEventListener('click', e => {
   const b = e.target.closest('.chip'); if (!b) return;
   cat = b.dataset.c || null; chips(); render();
@@ -146,7 +243,10 @@ $('#chips').addEventListener('click', e => {
 $('#q').addEventListener('input', e => { query = e.target.value; render(); });
 $('#reset').addEventListener('click', () => { if (Object.keys(votes).length) { votes = {}; save(); render(); } });
 
-fetch('recipes.json').then(r => r.json()).then(d => {
+const loadComments = () => fetch('comments.md', {cache: 'no-cache'})
+  .then(r => r.ok ? r.text() : '').then(t => { comments = parseComments(t); }).catch(() => {});
+
+Promise.all([fetch('recipes.json').then(r => r.json()), loadComments()]).then(([d]) => {
   data = d;
   for (const r of data.recipes) r._text = norm(JSON.stringify([r.title, r.ingredients, r.category]));
   chips(); render();
