@@ -1,0 +1,476 @@
+month,group,index,records,piece
+2026-11,Most exposed fifth,155.5386,Complete,3
+2026-11,Least exposed fifth,129.7203,Complete,3
+2026-11,Fourth fifth,141.0512,Complete,3
+2026-11,Middle fifth,152.8664,Complete,3
+2026-11,Second fifth,148.3916,Complete,3
+2026-10,Most exposed fifth,155.031,Complete,3
+2026-10,Least exposed fifth,127.8719,Complete,3
+2026-10,Fourth fifth,141.8752,Complete,3
+2026-10,Middle fifth,152.3362,Complete,3
+2026-10,Second fifth,148.0154,Complete,3
+2026-09,Most exposed fifth,152.5942,Complete,3
+2026-09,Least exposed fifth,127.959,Complete,3
+2026-09,Fourth fifth,142.0058,Complete,3
+2026-09,Middle fifth,152.046,Complete,3
+2026-09,Second fifth,146.3922,Complete,3
+2026-08,Most exposed fifth,154.7061,Complete,3
+2026-08,Least exposed fifth,130.5816,Complete,3
+2026-08,Fourth fifth,146.6084,Complete,3
+2026-08,Middle fifth,155.2976,Complete,3
+2026-08,Second fifth,142.7299,Complete,3
+2026-07,Most exposed fifth,148.9085,Complete,3
+2026-07,Least exposed fifth,130.8623,Complete,3
+2026-07,Fourth fifth,143.9353,Complete,3
+2026-07,Middle fifth,152.5063,Complete,3
+2026-07,Second fifth,140.0673,Complete,3
+2026-06,Most exposed fifth,140.6539,Complete,3
+2026-06,Least exposed fifth,131.9752,Complete,3
+2026-06,Fourth fifth,136.941,Complete,3
+2026-06,Middle fifth,146.3532,Complete,3
+2026-06,Second fifth,137.474,Complete,3
+2026-05,Most exposed fifth,139.1512,Complete,3
+2026-05,Least exposed fifth,135.7012,Complete,3
+2026-05,Fourth fifth,136.6194,Complete,3
+2026-05,Middle fifth,146.6233,Complete,3
+2026-05,Second fifth,140.3049,Complete,3
+2026-04,Most exposed fifth,138.806,Complete,3
+2026-04,Least exposed fifth,139.8239,Complete,3
+2026-04,Fourth fifth,137.2626,Complete,3
+2026-04,Middle fifth,147.8839,Complete,3
+2026-04,Second fifth,145.7686,Complete,3
+2026-03,Most exposed fifth,135.8209,Incomplete,2
+2026-03,Least exposed fifth,148.7758,Incomplete,2
+2026-03,Fourth fifth,137.554,Incomplete,2
+2026-03,Middle fifth,149.7549,Incomplete,2
+2026-03,Second fifth,152.0835,Incomplete,2
+2026-02,Most exposed fifth,130.7442,Incomplete,2
+2026-02,Least exposed fifth,162.3827,Incomplete,2
+2026-02,Fourth fifth,137.2726,Incomplete,2
+2026-02,Middle fifth,152.1161,Incomplete,2
+2026-02,Second fifth,157.4384,Incomplete,2
+2026-01,Most exposed fifth,129.0994,Incomplete,2
+2026-01,Least exposed fifth,163.1085,Incomplete,2
+2026-01,Fourth fifth,135.705,Incomplete,2
+2026-01,Middle fifth,150.2151,Incomplete,2
+2026-01,Second fifth,154.9045,Incomplete,2
+2025-12,Most exposed fifth,121.2712,Incomplete,2
+2025-12,Least exposed fifth,152.6372,Incomplete,2
+2025-12,Fourth fifth,127.8565,Incomplete,2
+2025-12,Middle fifth,140.3902,Incomplete,2
+2025-12,Second fifth,143.4425,Incomplete,2
+2025-11,Most exposed fifth,118.8649,Incomplete,2
+2025-11,Least exposed fifth,145.2724,Incomplete,2
+2025-11,Fourth fifth,124.3594,Incomplete,2
+2025-11,Middle fifth,135.8679,Incomplete,2
+2025-11,Second fifth,135.9893,Incomplete,2
+2025-10,Most exposed fifth,119.1999,Incomplete,2
+2025-10,Least exposed fifth,145.195,Incomplete,2
+2025-10,Fourth fifth,124.7211,Incomplete,2
+2025-10,Middle fifth,134.6773,Incomplete,2
+2025-10,Second fifth,134.6333,Incomplete,2
+2025-09,Most exposed fifth,118.875,Incomplete,2
+2025-09,Least exposed fifth,144.7014,Incomplete,2
+2025-09,Fourth fifth,124.4096,Incomplete,2
+2025-09,Middle fifth,132.9365,Incomplete,2
+2025-09,Second fifth,131.8321,Incomplete,2
+2025-08,Most exposed fifth,118.6212,Incomplete,2
+2025-08,Least exposed fifth,142.2917,Incomplete,2
+2025-08,Fourth fifth,124.3393,Incomplete,2
+2025-08,Middle fifth,131.2156,Incomplete,2
+2025-08,Second fifth,127.576,Incomplete,2
+2025-07,Most exposed fifth,115.3417,Incomplete,2
+2025-07,Least exposed fifth,143.8304,Incomplete,2
+2025-07,Fourth fifth,122.2289,Incomplete,2
+2025-07,Middle fifth,128.2041,Incomplete,2
+2025-07,Second fifth,125.2301,Incomplete,2
+2025-06,Most exposed fifth,111.2803,Incomplete,2
+2025-06,Least exposed fifth,137.9657,Incomplete,2
+2025-06,Fourth fifth,116.4004,Incomplete,2
+2025-06,Middle fifth,121.8009,Incomplete,2
+2025-06,Second fifth,120.6671,Incomplete,2
+2025-05,Most exposed fifth,112.0926,Incomplete,2
+2025-05,Least exposed fifth,138.0916,Incomplete,2
+2025-05,Fourth fifth,116.2295,Incomplete,2
+2025-05,Middle fifth,121.4907,Incomplete,2
+2025-05,Second fifth,121.845,Incomplete,2
+2025-04,Most exposed fifth,113.5953,Incomplete,2
+2025-04,Least exposed fifth,138.1883,Incomplete,2
+2025-04,Fourth fifth,116.3702,Incomplete,2
+2025-04,Middle fifth,122.011,Incomplete,2
+2025-04,Second fifth,125.4281,Incomplete,2
+2025-03,Most exposed fifth,115.4838,Incomplete,2
+2025-03,Least exposed fifth,138.9238,Incomplete,2
+2025-03,Fourth fifth,116.5411,Incomplete,2
+2025-03,Middle fifth,122.4912,Incomplete,2
+2025-03,Second fifth,130.7631,Incomplete,2
+2025-02,Most exposed fifth,118.7836,Incomplete,2
+2025-02,Least exposed fifth,138.2754,Incomplete,2
+2025-02,Fourth fifth,117.5058,Incomplete,2
+2025-02,Middle fifth,124.6923,Incomplete,2
+2025-02,Second fifth,134.1186,Incomplete,2
+2025-01,Most exposed fifth,120.2457,Incomplete,2
+2025-01,Least exposed fifth,131.7333,Incomplete,2
+2025-01,Fourth fifth,116.1391,Incomplete,2
+2025-01,Middle fifth,123.1516,Incomplete,2
+2025-01,Second fifth,132.5844,Incomplete,2
+2024-12,Most exposed fifth,119.4842,Complete,1
+2024-12,Least exposed fifth,120.8652,Complete,1
+2024-12,Fourth fifth,111.9787,Complete,1
+2024-12,Middle fifth,118.9295,Complete,1
+2024-12,Second fifth,126.8435,Complete,1
+2024-11,Most exposed fifth,116.5093,Complete,1
+2024-11,Least exposed fifth,110.6455,Complete,1
+2024-11,Fourth fifth,108.7931,Complete,1
+2024-11,Middle fifth,113.6968,Complete,1
+2024-11,Second fifth,117.4008,Complete,1
+2024-10,Most exposed fifth,117.5652,Complete,1
+2024-10,Least exposed fifth,107.9454,Complete,1
+2024-10,Fourth fifth,109.5769,Complete,1
+2024-10,Middle fifth,113.2666,Complete,1
+2024-10,Second fifth,116.4407,Complete,1
+2024-09,Most exposed fifth,118.4283,Complete,1
+2024-09,Least exposed fifth,108.0809,Complete,1
+2024-09,Fourth fifth,110.9738,Complete,1
+2024-09,Middle fifth,114.1771,Complete,1
+2024-09,Second fifth,116.896,Complete,1
+2024-08,Most exposed fifth,117.0271,Complete,1
+2024-08,Least exposed fifth,107.597,Complete,1
+2024-08,Fourth fifth,110.9637,Complete,1
+2024-08,Middle fifth,112.9165,Complete,1
+2024-08,Second fifth,108.9775,Complete,1
+2024-07,Most exposed fifth,114.0826,Complete,1
+2024-07,Least exposed fifth,107.5583,Complete,1
+2024-07,Fourth fifth,109.7076,Complete,1
+2024-07,Middle fifth,111.6458,Complete,1
+2024-07,Second fifth,107.4928,Complete,1
+2024-06,Most exposed fifth,108.4882,Complete,1
+2024-06,Least exposed fifth,107.1906,Complete,1
+2024-06,Fourth fifth,104.08,Complete,1
+2024-06,Middle fifth,105.8429,Complete,1
+2024-06,Second fifth,104.0384,Complete,1
+2024-05,Most exposed fifth,108.2953,Complete,1
+2024-05,Least exposed fifth,109.3874,Complete,1
+2024-05,Fourth fifth,103.9695,Complete,1
+2024-05,Middle fifth,105.5428,Complete,1
+2024-05,Second fifth,105.4439,Complete,1
+2024-04,Most exposed fifth,108.3765,Complete,1
+2024-04,Least exposed fifth,113.6069,Complete,1
+2024-04,Fourth fifth,105.0447,Complete,1
+2024-04,Middle fifth,107.1036,Complete,1
+2024-04,Second fifth,109.6011,Complete,1
+2024-03,Most exposed fifth,108.6202,Complete,1
+2024-03,Least exposed fifth,120.1587,Complete,1
+2024-03,Fourth fifth,106.4416,Complete,1
+2024-03,Middle fifth,109.0545,Complete,1
+2024-03,Second fifth,116.0447,Complete,1
+2024-02,Most exposed fifth,109.8183,Complete,1
+2024-02,Least exposed fifth,125.046,Complete,1
+2024-02,Fourth fifth,107.9992,Complete,1
+2024-02,Middle fifth,111.4657,Complete,1
+2024-02,Second fifth,120.3801,Complete,1
+2024-01,Most exposed fifth,109.7979,Complete,1
+2024-01,Least exposed fifth,124.4459,Complete,1
+2024-01,Fourth fifth,107.7078,Complete,1
+2024-01,Middle fifth,111.6258,Complete,1
+2024-01,Second fifth,120.1821,Complete,1
+2023-12,Most exposed fifth,105.8178,Complete,1
+2023-12,Least exposed fifth,115.6199,Complete,1
+2023-12,Fourth fifth,102.8138,Complete,1
+2023-12,Middle fifth,106.1231,Complete,1
+2023-12,Second fifth,111.8975,Complete,1
+2023-11,Most exposed fifth,103.9598,Complete,1
+2023-11,Least exposed fifth,104.0453,Complete,1
+2023-11,Fourth fifth,99.8593,Complete,1
+2023-11,Middle fifth,100.7204,Complete,1
+2023-11,Second fifth,103.3752,Complete,1
+2023-10,Most exposed fifth,105.5945,Complete,1
+2023-10,Least exposed fifth,99.5451,Complete,1
+2023-10,Fourth fifth,100.4723,Complete,1
+2023-10,Middle fifth,99.99,Complete,1
+2023-10,Second fifth,102.2271,Complete,1
+2023-09,Most exposed fifth,106.488,Complete,1
+2023-09,Least exposed fifth,99.7581,Complete,1
+2023-09,Fourth fifth,102.0098,Complete,1
+2023-09,Middle fifth,101.5108,Complete,1
+2023-09,Second fifth,102.7319,Complete,1
+2023-08,Most exposed fifth,105.5945,Complete,1
+2023-08,Least exposed fifth,99.1387,Complete,1
+2023-08,Fourth fifth,102.9846,Complete,1
+2023-08,Middle fifth,102.4612,Complete,1
+2023-08,Second fifth,96.2684,Complete,1
+2023-07,Most exposed fifth,103.0257,Complete,1
+2023-07,Least exposed fifth,99.8839,Complete,1
+2023-07,Fourth fifth,102.1807,Complete,1
+2023-07,Middle fifth,101.7209,Complete,1
+2023-07,Second fifth,95.3974,Complete,1
+2023-06,Most exposed fifth,97.6952,Complete,1
+2023-06,Least exposed fifth,99.3032,Complete,1
+2023-06,Fourth fifth,97.1259,Complete,1
+2023-06,Middle fifth,96.6883,Complete,1
+2023-06,Second fifth,93.2099,Complete,1
+2023-05,Most exposed fifth,98.477,Complete,1
+2023-05,Least exposed fifth,102.2936,Complete,1
+2023-05,Fourth fifth,97.6384,Complete,1
+2023-05,Middle fifth,97.7289,Complete,1
+2023-05,Second fifth,95.7636,Complete,1
+2023-04,Most exposed fifth,99.3299,Complete,1
+2023-04,Least exposed fifth,107.4906,Complete,1
+2023-04,Fourth fifth,99.9096,Complete,1
+2023-04,Middle fifth,99.8399,Complete,1
+2023-04,Second fifth,100.1782,Complete,1
+2023-03,Most exposed fifth,100.1523,Complete,1
+2023-03,Least exposed fifth,115.6586,Complete,1
+2023-03,Fourth fifth,102.7133,Complete,1
+2023-03,Middle fifth,103.2116,Complete,1
+2023-03,Second fifth,107.7007,Complete,1
+2023-02,Most exposed fifth,101.4418,Complete,1
+2023-02,Least exposed fifth,120.4878,Complete,1
+2023-02,Fourth fifth,105.5572,Complete,1
+2023-02,Middle fifth,106.4332,Complete,1
+2023-02,Second fifth,113.0753,Complete,1
+2023-01,Most exposed fifth,102.1728,Complete,1
+2023-01,Least exposed fifth,119.3748,Complete,1
+2023-01,Fourth fifth,105.7683,Complete,1
+2023-01,Middle fifth,107.3437,Complete,1
+2023-01,Second fifth,113.9661,Complete,1
+2022-12,Most exposed fifth,101.5433,Complete,1
+2022-12,Least exposed fifth,111.5649,Complete,1
+2022-12,Fourth fifth,102.8942,Complete,1
+2022-12,Middle fifth,103.902,Complete,1
+2022-12,Second fifth,107.2652,Complete,1
+2022-11,Most exposed fifth,100,Complete,1
+2022-11,Least exposed fifth,100,Complete,1
+2022-11,Fourth fifth,100,Complete,1
+2022-11,Middle fifth,100,Complete,1
+2022-11,Second fifth,100,Complete,1
+2022-10,Most exposed fifth,101.5332,Complete,1
+2022-10,Least exposed fifth,96.7773,Complete,1
+2022-10,Fourth fifth,100.4924,Complete,1
+2022-10,Middle fifth,100.05,Complete,1
+2022-10,Second fifth,98.9805,Complete,1
+2022-09,Most exposed fifth,102.5282,Complete,1
+2022-09,Least exposed fifth,95.7805,Complete,1
+2022-09,Fourth fifth,100.814,Complete,1
+2022-09,Middle fifth,100.7604,Complete,1
+2022-09,Second fifth,99.5645,Complete,1
+2022-08,Most exposed fifth,101.1473,Complete,1
+2022-08,Least exposed fifth,94.5901,Complete,1
+2022-08,Fourth fifth,100.4924,Complete,1
+2022-08,Middle fifth,100.6703,Complete,1
+2022-08,Second fifth,91.4184,Complete,1
+2022-07,Most exposed fifth,95.2686,Complete,1
+2022-07,Least exposed fifth,92.2868,Complete,1
+2022-07,Fourth fifth,95.3673,Complete,1
+2022-07,Middle fifth,96.6483,Complete,1
+2022-07,Second fifth,86.4991,Complete,1
+2022-06,Most exposed fifth,89.8873,Complete,1
+2022-06,Least exposed fifth,92.0836,Complete,1
+2022-06,Fourth fifth,89.8704,Complete,1
+2022-06,Middle fifth,91.0855,Complete,1
+2022-06,Second fifth,84.3512,Complete,1
+2022-05,Most exposed fifth,89.9888,Complete,1
+2022-05,Least exposed fifth,96.3031,Complete,1
+2022-05,Fourth fifth,90.1015,Complete,1
+2022-05,Middle fifth,91.8659,Complete,1
+2022-05,Second fifth,86.7564,Complete,1
+2022-04,Most exposed fifth,91.1362,Complete,1
+2022-04,Least exposed fifth,101.9452,Complete,1
+2022-04,Fourth fifth,92.3123,Complete,1
+2022-04,Middle fifth,93.907,Complete,1
+2022-04,Second fifth,91.2204,Complete,1
+2022-03,Most exposed fifth,92.6896,Complete,1
+2022-03,Least exposed fifth,107.5099,Complete,1
+2022-03,Fourth fifth,94.3322,Complete,1
+2022-03,Middle fifth,96.7684,Complete,1
+2022-03,Second fifth,97.377,Complete,1
+2022-02,Most exposed fifth,95.2787,Complete,1
+2022-02,Least exposed fifth,112.5811,Complete,1
+2022-02,Fourth fifth,96.8747,Complete,1
+2022-02,Middle fifth,101.0705,Complete,1
+2022-02,Second fifth,103.7019,Complete,1
+2022-01,Most exposed fifth,97.2688,Complete,1
+2022-01,Least exposed fifth,112.6488,Complete,1
+2022-01,Fourth fifth,98.3519,Complete,1
+2022-01,Middle fifth,102.5913,Complete,1
+2022-01,Second fifth,106.5327,Complete,1
+2021-12,Most exposed fifth,97.5835,Complete,1
+2021-12,Least exposed fifth,105.6421,Complete,1
+2021-12,Fourth fifth,95.8497,Complete,1
+2021-12,Middle fifth,100.2201,Complete,1
+2021-12,Second fifth,101.3758,Complete,1
+2021-11,Most exposed fifth,96.9845,Complete,1
+2021-11,Least exposed fifth,94.9192,Complete,1
+2021-11,Fourth fifth,93.9202,Complete,1
+2021-11,Middle fifth,96.8784,Complete,1
+2021-11,Second fifth,94.5759,Complete,1
+2021-10,Most exposed fifth,101.7768,Complete,1
+2021-10,Least exposed fifth,94.3676,Complete,1
+2021-10,Fourth fifth,96.9752,Complete,1
+2021-10,Middle fifth,99.6798,Complete,1
+2021-10,Second fifth,97.4463,Complete,1
+2021-09,Most exposed fifth,106.4575,Complete,1
+2021-09,Least exposed fifth,96.9805,Complete,1
+2021-09,Fourth fifth,101.4873,Complete,1
+2021-09,Middle fifth,103.922,Complete,1
+2021-09,Second fifth,102.425,Complete,1
+2021-08,Most exposed fifth,108.6303,Complete,1
+2021-08,Least exposed fifth,99.4,Complete,1
+2021-08,Fourth fifth,105.718,Complete,1
+2021-08,Middle fifth,106.9535,Complete,1
+2021-08,Second fifth,100.3464,Complete,1
+2021-07,Most exposed fifth,108.275,Complete,1
+2021-07,Least exposed fifth,102.0904,Complete,1
+2021-07,Fourth fifth,107.2254,Complete,1
+2021-07,Middle fifth,108.8644,Complete,1
+2021-07,Second fifth,102.7319,Complete,1
+2021-06,Most exposed fifth,107.4119,Complete,1
+2021-06,Least exposed fifth,104.5001,Complete,1
+2021-06,Fourth fifth,106.0094,Complete,1
+2021-06,Middle fifth,108.4042,Complete,1
+2021-06,Second fifth,105.0579,Complete,1
+2021-05,Most exposed fifth,111.3717,Complete,1
+2021-05,Least exposed fifth,109.7455,Complete,1
+2021-05,Fourth fifth,109.7478,Complete,1
+2021-05,Middle fifth,112.9865,Complete,1
+2021-05,Second fifth,112.4517,Complete,1
+2021-04,Most exposed fifth,114.7325,Complete,1
+2021-04,Least exposed fifth,115.8328,Complete,1
+2021-04,Fourth fifth,113.265,Complete,1
+2021-04,Middle fifth,116.6183,Complete,1
+2021-04,Second fifth,119.6575,Complete,1
+2021-03,Most exposed fifth,116.0625,Complete,1
+2021-03,Least exposed fifth,122.2297,Complete,1
+2021-03,Fourth fifth,114.8025,Complete,1
+2021-03,Middle fifth,118.9695,Complete,1
+2021-03,Second fifth,124.6461,Complete,1
+2021-02,Most exposed fifth,117.7581,Complete,1
+2021-02,Least exposed fifth,124.1169,Complete,1
+2021-02,Fourth fifth,115.094,Complete,1
+2021-02,Middle fifth,121.4607,Complete,1
+2021-02,Second fifth,128.2688,Complete,1
+2021-01,Most exposed fifth,118.2557,Complete,1
+2021-01,Least exposed fifth,120.8555,Complete,1
+2021-01,Fourth fifth,114.1895,Complete,1
+2021-01,Middle fifth,121.3407,Complete,1
+2021-01,Second fifth,127.8432,Complete,1
+2020-12,Most exposed fifth,115.2706,Complete,1
+2020-12,Least exposed fifth,111.1875,Complete,1
+2020-12,Fourth fifth,108.6222,Complete,1
+2020-12,Middle fifth,115.4177,Complete,1
+2020-12,Second fifth,119.8456,Complete,1
+2020-11,Most exposed fifth,112.8338,Complete,1
+2020-11,Least exposed fifth,99.2742,Complete,1
+2020-11,Fourth fifth,104.6227,Complete,1
+2020-11,Middle fifth,110.015,Complete,1
+2020-11,Second fifth,110.3435,Complete,1
+2020-10,Most exposed fifth,112.5597,Complete,1
+2020-10,Least exposed fifth,97.087,Complete,1
+2020-10,Fourth fifth,103.6579,Complete,1
+2020-10,Middle fifth,110.2251,Complete,1
+2020-10,Second fifth,108.0471,Complete,1
+2020-09,Most exposed fifth,113.7476,Complete,1
+2020-09,Least exposed fifth,99.6516,Complete,1
+2020-09,Fourth fifth,105.6678,Complete,1
+2020-09,Middle fifth,112.5663,Complete,1
+2020-09,Second fifth,109.9178,Complete,1
+2020-08,Most exposed fifth,112.7221,Complete,1
+2020-08,Least exposed fifth,102.1388,Complete,1
+2020-08,Fourth fifth,107.1249,Complete,1
+2020-08,Middle fifth,114.7474,Complete,1
+2020-08,Second fifth,107.2058,Complete,1
+2020-07,Most exposed fifth,111.3616,Complete,1
+2020-07,Least exposed fifth,102.8549,Complete,1
+2020-07,Fourth fifth,107.5168,Complete,1
+2020-07,Middle fifth,115.4077,Complete,1
+2020-07,Second fifth,107.8195,Complete,1
+2020-06,Most exposed fifth,105.9092,Complete,1
+2020-06,Least exposed fifth,100.7065,Complete,1
+2020-06,Fourth fifth,102.05,Complete,1
+2020-06,Middle fifth,110.7054,Complete,1
+2020-06,Second fifth,106.3249,Complete,1
+2020-05,Most exposed fifth,104.6401,Complete,1
+2020-05,Least exposed fifth,98.8774,Complete,1
+2020-05,Fourth fifth,100.412,Complete,1
+2020-05,Middle fifth,109.5948,Complete,1
+2020-05,Second fifth,105.8794,Complete,1
+2020-04,Most exposed fifth,98.6293,Complete,1
+2020-04,Least exposed fifth,96.3999,Complete,1
+2020-04,Fourth fifth,95.0859,Complete,1
+2020-04,Middle fifth,103.7419,Complete,1
+2020-04,Second fifth,101.5243,Complete,1
+2020-03,Most exposed fifth,83.5516,Complete,1
+2020-03,Least exposed fifth,93.7288,Complete,1
+2020-03,Fourth fifth,82.7455,Complete,1
+2020-03,Middle fifth,88.3942,Complete,1
+2020-03,Second fifth,88.9142,Complete,1
+2020-02,Most exposed fifth,81.5514,Complete,1
+2020-02,Least exposed fifth,98.6838,Complete,1
+2020-02,Fourth fifth,81.6903,Complete,1
+2020-02,Middle fifth,87.5838,Complete,1
+2020-02,Second fifth,90.1514,Complete,1
+2020-01,Most exposed fifth,83.0744,Complete,1
+2020-01,Least exposed fifth,98.4709,Complete,1
+2020-01,Fourth fifth,82.7957,Complete,1
+2020-01,Middle fifth,88.4542,Complete,1
+2020-01,Second fifth,92.9328,Complete,1
+2019-12,Most exposed fifth,81.7037,Complete,1
+2019-12,Least exposed fifth,89.0835,Complete,1
+2019-12,Fourth fifth,79.0473,Complete,1
+2019-12,Middle fifth,82.9515,Complete,1
+2019-12,Second fifth,85.4202,Complete,1
+2019-11,Most exposed fifth,79.7441,Complete,1
+2019-11,Least exposed fifth,75.6508,Complete,1
+2019-11,Fourth fifth,75.2889,Complete,1
+2019-11,Middle fifth,77.3687,Complete,1
+2019-11,Second fifth,75.8883,Complete,1
+2019-10,Most exposed fifth,82.4246,Complete,1
+2019-10,Least exposed fifth,72.5927,Complete,1
+2019-10,Fourth fifth,75.7311,Complete,1
+2019-10,Middle fifth,77.2486,Complete,1
+2019-10,Second fifth,75.3638,Complete,1
+2019-09,Most exposed fifth,85.1762,Complete,1
+2019-09,Least exposed fifth,73.1927,Complete,1
+2019-09,Fourth fifth,78.5851,Complete,1
+2019-09,Middle fifth,79.6498,Complete,1
+2019-09,Second fifth,77.5314,Complete,1
+2019-08,Most exposed fifth,86.6382,Complete,1
+2019-08,Least exposed fifth,74.0443,Complete,1
+2019-08,Fourth fifth,82.0119,Complete,1
+2019-08,Middle fifth,82.091,Complete,1
+2019-08,Second fifth,73.4831,Complete,1
+2019-07,Most exposed fifth,85.0137,Complete,1
+2019-07,Least exposed fifth,75.5541,Complete,1
+2019-07,Fourth fifth,82.032,Complete,1
+2019-07,Middle fifth,82.2611,Complete,1
+2019-07,Second fifth,73.6613,Complete,1
+2019-06,Most exposed fifth,79.7746,Complete,1
+2019-06,Least exposed fifth,75.9412,Complete,1
+2019-06,Fourth fifth,76.3039,Complete,1
+2019-06,Middle fifth,76.5483,Complete,1
+2019-06,Second fifth,70.969,Complete,1
+2019-05,Most exposed fifth,80.7696,Complete,1
+2019-05,Least exposed fifth,79.6574,Complete,1
+2019-05,Fourth fifth,76.726,Complete,1
+2019-05,Middle fifth,77.6888,Complete,1
+2019-05,Second fifth,73.7207,Complete,1
+2019-04,Most exposed fifth,83.115,Complete,1
+2019-04,Least exposed fifth,85.4447,Complete,1
+2019-04,Fourth fifth,79.188,Complete,1
+2019-04,Middle fifth,79.8599,Complete,1
+2019-04,Second fifth,79.1448,Complete,1
+2019-03,Most exposed fifth,85.3589,Complete,1
+2019-03,Least exposed fifth,96.9612,Complete,1
+2019-03,Fourth fifth,83.5092,Complete,1
+2019-03,Middle fifth,84.5423,Complete,1
+2019-03,Second fifth,89.3596,Complete,1
+2019-02,Most exposed fifth,88.2018,Complete,1
+2019-02,Least exposed fifth,105.0421,Complete,1
+2019-02,Fourth fifth,86.5441,Complete,1
+2019-02,Middle fifth,89.7949,Complete,1
+2019-02,Second fifth,98.2876,Complete,1
+2019-01,Most exposed fifth,90.3137,Complete,1
+2019-01,Least exposed fifth,105.9228,Complete,1
+2019-01,Fourth fifth,87.5892,Complete,1
+2019-01,Middle fifth,91.3657,Complete,1
+2019-01,Second fifth,100.0594,Complete,1

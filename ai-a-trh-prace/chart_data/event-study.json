@@ -1,0 +1,217 @@
+{
+  "id": "event-study",
+  "data": "event-study.csv",
+  "type": "line",
+  "title": "Effect of AI exposure on registered jobseekers",
+  "subtitle": "Difference in jobseekers for each +10 points of exposure, relative to the base year (12 months to October). Occupations compared within the same major group. Band: 95 % confidence interval. Dotted: incomplete records",
+  "tabs": [
+    {
+      "id": "b2022",
+      "label": "Base year 2022"
+    },
+    {
+      "id": "b2019",
+      "label": "Base year 2019"
+    },
+    {
+      "id": "b2017",
+      "label": "Base year 2017"
+    },
+    {
+      "id": "b2015",
+      "label": "Base year 2015"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "month",
+      "label": "Month",
+      "format": "month"
+    },
+    {
+      "type": "linetype",
+      "field": "records",
+      "label": "Records",
+      "dashes": {
+        "Incomplete": "1.5 4"
+      }
+    },
+    {
+      "type": "group",
+      "field": "piece"
+    },
+    {
+      "type": "y",
+      "field": "effect_2022",
+      "label": "Effect",
+      "format": "percent",
+      "tab": "b2022"
+    },
+    {
+      "type": "se",
+      "field": "se_2022",
+      "label": "Standard error",
+      "format": "percent",
+      "tab": "b2022"
+    },
+    {
+      "type": "ymin",
+      "field": "low_2022",
+      "label": "95 % interval, low",
+      "format": "percent",
+      "tab": "b2022"
+    },
+    {
+      "type": "ymax",
+      "field": "high_2022",
+      "label": "95 % interval, high",
+      "format": "percent",
+      "tab": "b2022"
+    },
+    {
+      "type": "y",
+      "field": "effect_2019",
+      "label": "Effect",
+      "format": "percent",
+      "tab": "b2019"
+    },
+    {
+      "type": "se",
+      "field": "se_2019",
+      "label": "Standard error",
+      "format": "percent",
+      "tab": "b2019"
+    },
+    {
+      "type": "ymin",
+      "field": "low_2019",
+      "label": "95 % interval, low",
+      "format": "percent",
+      "tab": "b2019"
+    },
+    {
+      "type": "ymax",
+      "field": "high_2019",
+      "label": "95 % interval, high",
+      "format": "percent",
+      "tab": "b2019"
+    },
+    {
+      "type": "y",
+      "field": "effect_2017",
+      "label": "Effect",
+      "format": "percent",
+      "tab": "b2017"
+    },
+    {
+      "type": "se",
+      "field": "se_2017",
+      "label": "Standard error",
+      "format": "percent",
+      "tab": "b2017"
+    },
+    {
+      "type": "ymin",
+      "field": "low_2017",
+      "label": "95 % interval, low",
+      "format": "percent",
+      "tab": "b2017"
+    },
+    {
+      "type": "ymax",
+      "field": "high_2017",
+      "label": "95 % interval, high",
+      "format": "percent",
+      "tab": "b2017"
+    },
+    {
+      "type": "y",
+      "field": "effect_2015",
+      "label": "Effect",
+      "format": "percent",
+      "tab": "b2015"
+    },
+    {
+      "type": "se",
+      "field": "se_2015",
+      "label": "Standard error",
+      "format": "percent",
+      "tab": "b2015"
+    },
+    {
+      "type": "ymin",
+      "field": "low_2015",
+      "label": "95 % interval, low",
+      "format": "percent",
+      "tab": "b2015"
+    },
+    {
+      "type": "ymax",
+      "field": "high_2015",
+      "label": "95 % interval, high",
+      "format": "percent",
+      "tab": "b2015"
+    }
+  ],
+  "source": [
+    {
+      "name": "MPSV",
+      "dataset": "Registered jobseekers, MPSV and Labour Office open data",
+      "url": "https://data.mpsv.cz/portal"
+    },
+    {
+      "name": "ILO",
+      "dataset": "GenAI exposure index 2025 (ILO Working Paper 140)",
+      "url": "https://github.com/pgmyrek/2025_GenAI_scores_ISCO08"
+    }
+  ],
+  "data_note": "Regression of log jobseekers by 4-digit occupation on exposure in each month, with occupation and major group × month fixed effects; 379 occupations, March 2014 onwards. Standard errors are clustered by occupation and include the uncertainty of the base year. Dotted months come from a separate fit and have no interval, because the missing occupation codes bias them in ways a standard error does not show.",
+  "options": {
+    "table_by_tab": true,
+    "height": 420,
+    "y_domain": [-0.15, 0.2],
+    "annotations": [
+      {
+        "x": ["2025-01", "2026-03"],
+        "label": "Records break",
+        "align": "bottom",
+        "opacity": 0.1
+      },
+      {
+        "x": "2022-11",
+        "label": "ChatGPT launched"
+      },
+      {
+        "x": ["2021-11", "2022-10"],
+        "label": "Base year",
+        "align": "bottom",
+        "opacity": 0.18,
+        "tab": "b2022"
+      },
+      {
+        "x": ["2018-11", "2019-10"],
+        "label": "Base year",
+        "align": "bottom",
+        "opacity": 0.18,
+        "tab": "b2019"
+      },
+      {
+        "x": ["2016-11", "2017-10"],
+        "label": "Base year",
+        "align": "bottom",
+        "opacity": 0.18,
+        "tab": "b2017"
+      },
+      {
+        "x": ["2014-11", "2015-10"],
+        "label": "Base year",
+        "align": "bottom",
+        "opacity": 0.18,
+        "tab": "b2015"
+      }
+    ]
+  },
+  "last_updated": "2026-12-18",
+  "rows": 153
+}
