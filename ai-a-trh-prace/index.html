@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI and the labour market in the Czech Republic</title>
-<meta name="description" content="Three monthly indicators of whether generative AI is starting to show up in Czech unemployment, from Labour Office records.">
+<meta name="description" content="A look at whether generative AI is starting to show up in Czech unemployment, from Labour Office records.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="lib/charta/charts.css">
@@ -15,96 +15,85 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap">
-<a class="brand" href="index.html">AI a trh práce <span>· Czech labour market monitor</span></a>
-<nav aria-label="Main"><a href="index.html#indicators">Indicators</a><a href="index.html#method">Method and data</a></nav>
-</div></header>
 <main id="main" class="wrap">
-
-<section class="hero">
-<p class="meta">Pilot · Updated 18 December 2026 · Labour Office data to November 2026</p>
-<h1>AI and the labour market in the Czech Republic</h1>
-<p class="lede">Three indicators, updated every month from Labour Office records, that track whether generative AI is starting to show up in Czech unemployment. Each compares how the number of registered jobseekers has changed since ChatGPT launched in November 2022.</p>
-</section>
-
-<section id="indicators" aria-label="Headline indicators" class="ind">
-<div>
-<p class="big">+25.8<span>pp</span></p>
-<h2>Most vs least AI-exposed occupations</h2>
-<p>Jobseekers in the fifth of occupations most exposed to AI are up 56 % since November 2022, against 30 % in the least exposed fifth. The gap appeared only in 2026, after a change in Labour Office records.</p>
-<a class="more" href="#exposure">Read more ↓</a>
-</div>
-<div>
-<p class="big">+33.7<span>pp</span></p>
-<h2>Graduates vs non-graduates</h2>
-<p>Jobseekers with a university degree are up 75 % since November 2022. Those without one are up 41 %: 46 % with upper-secondary and 34 % with basic education.</p>
-<a class="more" href="#graduates">Read more ↓</a>
-</div>
-<div>
-<p class="big">−5.0<span>%</span></p>
-<h2>Young people in exposed occupations</h2>
-<p>Among jobseekers aged 25 or under, the number seeking AI-exposed jobs has fallen 5 % relative to those seeking other work. Every older age group shows the opposite.</p>
-<a class="more" href="#young">Read more ↓</a>
-</div>
-</section>
-<p class="under">pp = percentage points: the difference in growth between the two groups, November 2022 to November 2026. The third indicator is the ratio of the two groups. These are descriptive comparisons, not proof that AI caused the change.</p>
-
-<div class="cols">
-<nav class="toc" aria-label="On this page">
-<p>On this page</p>
-<div>
-<a href="#exposure">1 · AI-exposed occupations</a>
-<a class="sub" href="#event">Does it hold between similar jobs?</a>
-<a class="sub" href="#jobs">Which jobs are exposed?</a>
-<a class="sub" href="#pay">Are exposed jobs well paid?</a>
-<a class="sub" href="#map">Where do exposed workers live?</a>
-<a href="#graduates">2 · Graduates</a>
-<a href="#young">3 · Young people</a>
-<a href="#method">Method and data</a>
-</div>
-</nav>
-
 <article>
 
-<h2 id="exposure">Are AI-exposed occupations seeing more unemployment?</h2>
-<p>We sort occupations into five groups by how much of their work generative AI could do, using the ILO’s 2025 exposure index. Each group held about a fifth of registered jobseekers before ChatGPT. We then follow the jobseekers looking for work in each group.</p>
-<p>Until the end of 2024 the most and least exposed fifths moved together: both were about 20 % above their November 2022 level. Since the records recovered in April 2026, the most exposed fifth has pulled ahead, reaching <strong>56 % above</strong> November 2022 against <strong>30 %</strong> for the least exposed.</p>
-<p class="last">The middle fifths rose almost as much as the top one, so the gap is as much about the least exposed occupations rising slowly as about exposed ones rising fast. It also opened straight after the Labour Office changed how it records occupations. It is a signal to watch, not yet a confirmed AI effect.</p>
-<figure data-chart="jobseekers-by-exposure"><noscript><p><strong>Registered jobseekers by AI exposure.</strong> The chart needs JavaScript. <a href="chart_data/jobseekers-by-exposure.csv">Download the data (CSV)</a></p></noscript></figure>
+<h1 style="margin-top: 5em;">AI and Czech unemployment: a preliminary analysis</h1>
 
-<h3 id="event">Does the gap hold between similar jobs?</h3>
-<p>The groups above mix very different work. An event study compares occupations within the same major group, such as clerks with clerks, and asks each month whether the more exposed ones have gained more jobseekers since a base year.</p>
-<p>Through the end of 2024 there was no clear difference (+0.9 % on average for each 10 points of exposure, against 2022). In April to November 2026 there was one: <strong>+4.7 %</strong> on average, with a 95 % confidence interval of +0.3 % to +9.4 %.</p>
-<p class="last">The size depends on the base year. Against 2019 the 2026 effect is +3.6 % (−1.5 % to +9.0 %), so it could be zero; against 2017 it is +7.2 %. Exposed occupations were already gaining jobseekers before 2020, long before ChatGPT, and the 2026 rise follows the change in records. Read it as unconfirmed.</p>
-<figure data-chart="event-study"><noscript><p><strong>Effect of AI exposure on registered jobseekers.</strong> The chart needs JavaScript. <a href="chart_data/event-study.csv">Download the data (CSV)</a></p></noscript></figure>
+<p class="meta">Matouš Fiala <br /> December 2026</p>
+<p><i>Note: this is a first look at Czech unemployment data, a demo of a project I am requesting funding for. I do not have great confidence in my methodological choices and any conclusions should be taken with an appropriately sized pinch of salt</i></p>
 
-<h3 id="jobs">Which jobs are exposed?</h3>
-<p class="last">The ILO scores each occupation by how much of its tasks generative AI could perform. The highest scores go to clerical work such as bookkeeping, payroll and general office clerks, followed by finance, IT, translation and marketing. Jobseekers in IT and marketing rose fastest: applications programmers, systems administrators and marketing professionals were up more than 50 % by December 2024, against about 20 % for all jobseekers.</p>
+<p>With the quick pace of AI capability progress, AI systems may soon have large ripples in the labour markets. I aim to assess whether this is already underway.</p>
+
+<p>Firstly, which jobs do we expect to see impact at first? A popular approach is to break down a job into its constituent tasks – a programmer may spend time coding, coordinating with their team, communicating with clients etc. – and rating them in terms of how well AI does in them. From this, we get an average "automatibility" of the jobs.</p>
+
+
+<p>Some caveats are in order: since jobs are different from the sum of its tasks. A canonical example in labour economics is the bank teller: the introduction of the ATM automated the majority of a teller's task, yet ATMs made bank branches cheaper to run and teller numbers actually increased; at least before the advent of e-banking. Despite this, I think that if AI-driven automation was happening, we would see this first in the more automatisable professions.</p>
+
+<p>For my analysis, I took the estimates of the International Labour Organisation, who compiled an index of AI exposure for the standard ISCO list of occupations. </p>
+
+<h3 id="jobs">Who is exposed?</h3>
+<!--<p class="last">The ILO scores each occupation by how much of its tasks generative AI could perform. The highest scores go to clerical work such as bookkeeping, payroll and general office clerks, followed by finance, IT, translation and marketing. Jobseekers in IT and marketing rose fastest: applications programmers, systems administrators and marketing professionals were up more than 50 % by December 2024, against about 20 % for all jobseekers.</p>-->
+
+<p>When we look at the AI exposure ranking, we see two broad groups of professions: clerks and knowledge workers.</p>
 <figure>
 <figcaption class="fh"><div><b>The twelve most exposed occupations</b><span>Occupations with at least 200 jobseekers before ChatGPT. Exposure score from 0 (none) to 1 (all tasks)</span></div></figcaption>
 <div class="scrollx"><table style="min-width:560px"><thead><tr><th scope="col" style="width:46%">Occupation</th><th scope="col" style="width:22%">Exposure</th><th scope="col" class="n" style="width:16%">Jobseekers, 2022</th><th scope="col" class="n" style="width:16%">Change to Dec 2024</th></tr></thead><tbody><tr><th scope="row">Accounting and bookkeeping clerks</th><td><div class="bar"><span>0.64</span><i style="width:64px"></i></div></td><td class="n">1,558</td><td class="n">+12 %</td></tr><tr><th scope="row">Financial analysts</th><td><div class="bar"><span>0.62</span><i style="width:62px"></i></div></td><td class="n">348</td><td class="n">+28 %</td></tr><tr><th scope="row">Payroll clerks</th><td><div class="bar"><span>0.61</span><i style="width:61px"></i></div></td><td class="n">261</td><td class="n">+25 %</td></tr><tr><th scope="row">General office clerks</th><td><div class="bar"><span>0.60</span><i style="width:60px"></i></div></td><td class="n">16,990</td><td class="n">+16 %</td></tr><tr><th scope="row">Personnel clerks</th><td><div class="bar"><span>0.60</span><i style="width:60px"></i></div></td><td class="n">323</td><td class="n">+17 %</td></tr><tr><th scope="row">Translators, interpreters and other linguists</th><td><div class="bar"><span>0.59</span><i style="width:59px"></i></div></td><td class="n">500</td><td class="n">+10 %</td></tr><tr><th scope="row">Receptionists (general)</th><td><div class="bar"><span>0.57</span><i style="width:57px"></i></div></td><td class="n">1,154</td><td class="n">+14 %</td></tr><tr><th scope="row">Applications programmers</th><td><div class="bar"><span>0.57</span><i style="width:57px"></i></div></td><td class="n">598</td><td class="n hi">+53 %</td></tr><tr><th scope="row">Financial and investment advisers</th><td><div class="bar"><span>0.57</span><i style="width:57px"></i></div></td><td class="n">312</td><td class="n">+11 %</td></tr><tr><th scope="row">Systems administrators</th><td><div class="bar"><span>0.57</span><i style="width:57px"></i></div></td><td class="n">247</td><td class="n hi">+58 %</td></tr><tr><th scope="row">Travel consultants and clerks</th><td><div class="bar"><span>0.56</span><i style="width:56px"></i></div></td><td class="n">297</td><td class="n">+3 %</td></tr><tr><th scope="row">Advertising and marketing professionals</th><td><div class="bar"><span>0.55</span><i style="width:55px"></i></div></td><td class="n">562</td><td class="n hi">+51 %</td></tr></tbody></table></div>
 <div class="fl"><span>Source: <a href="https://data.mpsv.cz/portal">MPSV open data</a>; <a href="https://github.com/pgmyrek/2025_GenAI_scores_ISCO08">ILO GenAI exposure index (2025)</a>. Change from October 2022.</span><a class="more" href="occupations.html">All 379 occupations →</a></div>
 </figure>
 
-<h3 id="pay">Are exposed jobs well paid?</h3>
-<p class="last">Only partly. The most exposed occupations are clerical, and most clerks earn less than the typical employee. Finance and IT professionals are exposed too, but well paid. The lowest-paid jobs, such as cleaners, cooks and labourers, are among the least exposed.</p>
+<p>These two groups differ in their wage structure: clerks tend to earn close to the median wage (40 000–50 000 CZK per month), while knowledge workers concentrate on the higher end of the wage spectrum. Interestingly, there higher-paid a job is, the more exposed to AI it is – with the exception of clerks. This is in contrast with previous waves of automation which hit lower paid workers.</p>
+
 <figure data-chart="wages"><noscript><p><strong>AI exposure and median monthly wage.</strong> The chart needs JavaScript. <a href="chart_data/wages.csv">Download the data (CSV)</a></p></noscript></figure>
 
-<h3 id="map">Where do exposed workers live?</h3>
-<p class="last">Nationally, one in five employed people (19.8 %) works in the most exposed fifth of occupations. In Praha it is 30 %, with its commuter belt (Černošice, Brandýs nad Labem, Říčany) and Brno close behind. The lowest shares, around 10 %, are in small towns along the borders such as Aš, Kraslice and Rumburk. Exposure means tasks AI could do, not a forecast of job losses.</p>
+<p>If AI-driven unemployment materialises, this "reversal or fortune" may reshape the social map of the Czech Republic. So far, active labour market policies (such as unemployment benefits or requalification programmes) focused mainly on deindustrialising regions of Northern Bohemia and Silesia (the former Sudetenland). However, AI exposed jobs concentrate in richer urban centres, most intensely in the Prague and Brno agglomerations. </p>
+
 <figure data-chart="map"><noscript><p><strong>Where exposed workers live.</strong> The chart needs JavaScript. <a href="chart_data/map.csv">Download the data (CSV)</a></p></noscript></figure>
 
-<h2 id="graduates">Are graduates hit harder?</h2>
-<p>Jobseekers with a university degree have grown much faster than any other group since ChatGPT. By November 2026 there were <strong>75 % more</strong> of them than in November 2022, against 46 % more with upper-secondary and 34 % more with basic education.</p>
-<p class="last">A Swiss study (Dorn et al., 2026) finds the effects of generative AI concentrated among graduates. Education is recorded for every jobseeker, so this series is not affected by the break in occupation records. On its own it shows a correlation, not an AI effect. The yearly spikes are students registering after they finish in summer.</p>
+
+
+<h2 id="exposure">Are AI-exposed occupations seeing more unemployment?</h2>
+<!--<p>I sort occupations into five groups by how much of their work generative AI could do, using the ILO’s 2025 exposure index. Each group held about a fifth of registered jobseekers before ChatGPT. I then follow the jobseekers looking for work in each group.</p>-->
+<!--<p>Until the end of 2024 the most and least exposed fifths moved together: both were about 20 % above their November 2022 level. Since the records recovered in April 2026, the most exposed fifth has pulled ahead, reaching <strong>56 % above</strong> November 2022 against <strong>30 %</strong> for the least exposed.</p>-->
+<!--<p class="last">The middle fifths rose almost as much as the top one, so the gap is as much about the least exposed occupations rising slowly as about exposed ones rising fast. It also opened straight after the Labour Office changed how it records occupations. It is a signal to watch, not yet a confirmed AI effect.</p>-->
+
+<p>I believe the current data is inconclusive. There are some signs of unemployment concentrating in more AI exposed jobs: compared to the state on the eve of the release of ChatGPT, employment seekers in the most exposed quintile grew 56 %, compared to 30 % in the least exposed quintile of jobs. However, there is no apparent divergence between the most exposed jobs and jobs of middling exposure.</p>
+
+<p>Note that the Labour ministry enacted a misfortunately timed reform connected to unemployment in 2025, which resulted in a logging disruption: a large amount of 2025 employment seekers in 2025 were missing the ISCO code for their primary occupation of interest. This seemed to be concentrated among more AI-exposed professions, so I don't consider 2025 data to be accurate. In general, unemplyoment data is a slice of the whole labour market, as not all seekers register as unemployed.</p>
+
+<figure data-chart="jobseekers-by-exposure"><noscript><p><strong>Registered jobseekers by AI exposure.</strong> The chart needs JavaScript. <a href="chart_data/jobseekers-by-exposure.csv">Download the data (CSV)</a></p></noscript></figure>
+
+<!--<p>The groups above mix very different work. An event study compares occupations within the same major group, such as clerks with clerks, and asks each month whether the more exposed ones have gained more jobseekers since a base year.</p>-->
+<!--<p>Through the end of 2024 there was no clear difference (+0.9 % on average for each 10 points of exposure, against 2022). In April to November 2026 there was one: <strong>+4.7 %</strong> on average, with a 95 % confidence interval of +0.3 % to +9.4 %.</p>-->
+<!--<p class="last">The size depends on the base year. Against 2019 the 2026 effect is +3.6 % (−1.5 % to +9.0 %), so it could be zero; against 2017 it is +7.2 %. Exposed occupations were already gaining jobseekers before 2020, long before ChatGPT, and the 2026 rise follows the change in records. Read it as unconfirmed.</p>-->
+
+<p>An event study that assesses the divergence between least- and most-exposed jobs after 2022 confirms that the growth in most-most exposed jobs is statistically significant. I compare the divergence within major occupation groups to account for larger structural changes. However, I cannot claim that this divergence is causal, ie. definitely attributable to AI: we se a pre-trend here: unemployment AI-exposed jobs was relatively growing even before AI. There are other resons why we would see the recent uptick that are unrelated to modern AI systems. To this end, this analysis in <b>purely descriptive</b>. I expect that if AI-driven disruptions happens, we would see an absolutely unambiguous divergence in these charts, clearly breaking with the previous trend.</p>
+
+<p>This will be the backbone of my analysis, and I'd like to conduct it properly, according to the standards of economic literature. I expect this to be the most labour intensive part of the first phase of the project.</p>
+
+<figure data-chart="event-study"><noscript><p><strong>Effect of AI exposure on registered jobseekers.</strong> The chart needs JavaScript. <a href="chart_data/event-study.csv">Download the data (CSV)</a></p></noscript></figure>
+
+<h2 id="graduates">Alternative measures</h2>
+<!--<p>Jobseekers with a university degree have grown much faster than any other group since ChatGPT. By November 2026 there were <strong>75 % more</strong> of them than in November 2022, against 46 % more with upper-secondary and 34 % more with basic education.</p>-->
+<!--<p class="last">A Swiss study (Dorn et al., 2026) finds the effects of generative AI concentrated among graduates. Education is recorded for every jobseeker, so this series is not affected by the break in occupation records. On its own it shows a correlation, not an AI effect. The yearly spikes are students registering after they finish in summer.</p>-->
+
+<p>In connection with AI-driven unemployment, two other indicators are commonly discussed. We would expect youger employees to be hit the hardest – sometimes called the <i>Junior apocalypse</i>, along with university graduates. </p>
+
+<p>In Czech data, we do see that growth in graduate unemployment outpaced the growth among less educated workers. However – yet again – there was already a pre-trend here.</p>
+
 <figure data-chart="jobseekers-by-education"><noscript><p><strong>Registered jobseekers by education.</strong> The chart needs JavaScript. <a href="chart_data/jobseekers-by-education.csv">Download the data (CSV)</a></p></noscript></figure>
 
-<h2 id="young">Are young people the first to feel it?</h2>
-<p>In US payroll data, employment of 22 to 25-year-olds in AI-exposed jobs fell well behind their peers in less exposed jobs (Brynjolfsson et al., 2026). Czech registry data point the other way so far. Among jobseekers aged 25 or under, the number seeking exposed occupations has fallen <strong>5 %</strong> since November 2022 relative to those seeking other work. In every older age group the gap went the other way, by 6 to 9 %.</p>
-<p class="last">A count of jobseekers cannot tell fewer layoffs apart from fewer young people aiming at these jobs, so this does not contradict the US result. The age bands also changed in 2025, when the youngest group became 24 or under.</p>
+<!--<p>In US payroll data, employment of 22 to 25-year-olds in AI-exposed jobs fell well behind their peers in less exposed jobs (Brynjolfsson et al., 2026). Czech registry data point the other way so far. Among jobseekers aged 25 or under, the number seeking exposed occupations has fallen <strong>5 %</strong> since November 2022 relative to those seeking other work. In every older age group the gap went the other way, by 6 to 9 %.</p>-->
+<!--<p class="last">A count of jobseekers cannot tell fewer layoffs apart from fewer young people aiming at these jobs, so this does not contradict the US result. The age bands also changed in 2025, when the youngest group became 24 or under.</p>-->
+
+<p>It seems that there is no clearly apparent <i>Junior apocalypse</i> in the Czech data: yout unemplyoment has declined relative to 2022. At the risk of sounding like a broken records, youth unemployment was already decreasing even before 2022.</p>
+
 <figure data-chart="jobseekers-by-age"><noscript><p><strong>Jobseekers in exposed occupations, by age.</strong> The chart needs JavaScript. <a href="chart_data/jobseekers-by-age.csv">Download the data (CSV)</a></p></noscript></figure>
 
+<p><i>Disclaimer: Claude Opus 5.5 was used to create the charts, their descriptions and the methodology note below. All other text is hand-written.</i></p>
+
 <h2 id="method">Method and data</h2>
+
 <div class="method">
 <p><strong>Unemployment.</strong> End-of-month count of registered jobseekers (<span lang="cs">uchazeči o zaměstnání</span>) by the 4-digit CZ-ISCO occupation they seek, from MPSV and Labour Office open data, March 2014 to November 2026. Charts start in 2019.</p>
 <p><strong>Exposure.</strong> ILO–NASK 2025 GenAI index (Gmyrek et al., ILO Working Paper 140): the average AI score of each occupation’s tasks. Fifths are weighted by jobseekers in the year before ChatGPT.</p>
@@ -114,10 +103,9 @@
 <p><strong>Next.</strong> Regional breakdowns and scenarios from a sectoral model of the labour market.</p>
 </div>
 </article>
-</div>
 </main>
 
-<footer class="bot"><div class="wrap"><span>Pilot, December 2026. Charts and text under CC BY 4.0.</span><span>Data: MPSV, ČSÚ, ISPV, ILO</span></div></footer>
+<footer class="bot wrap">Pilot, December 2026. Data: MPSV, ČSÚ, ISPV, ILO. Charts and text under CC BY 4.0.</footer>
 <script src="site.js" defer></script>
 </body>
 </html>

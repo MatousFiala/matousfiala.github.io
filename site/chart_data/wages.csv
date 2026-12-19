@@ -1,0 +1,316 @@
+isco4,occupation,group,wage,exposure,employees
+4132,Data entry clerks,Technicians and clerks,39000,0.7,3220
+4131,Typists and word processing operators,Technicians and clerks,36300,0.65,1880
+4311,Accounting and bookkeeping clerks,Technicians and clerks,35900,0.64,40310
+4312,"Statistical, finance and insurance clerks",Technicians and clerks,44200,0.64,3660
+4419,Clerical support workers not elsewhere classified,Technicians and clerks,44500,0.63,10440
+3311,Securities and finance dealers and brokers,Technicians and clerks,46400,0.63,1220
+2413,Financial analysts,Managers and professionals,72500,0.62,12030
+4313,Payroll clerks,Technicians and clerks,38800,0.61,4350
+5244,Contact centre salespersons,"Service, sales, manual and other",42100,0.61,720
+4110,General office clerks,Technicians and clerks,32600,0.6,92810
+3312,Credit and loans officers,Technicians and clerks,53500,0.6,11150
+4416,Personnel clerks,Technicians and clerks,44400,0.6,5130
+2513,Web and multimedia developers,Managers and professionals,84300,0.6,1050
+2643,"Translators, interpreters and other linguists",Managers and professionals,41700,0.59,640
+4222,Contact centre information clerks,Technicians and clerks,39400,0.58,19190
+4120,Secretaries (general),Technicians and clerks,37800,0.58,14870
+4211,Bank tellers and related clerks,Technicians and clerks,31000,0.58,6330
+2522,Systems administrators,Managers and professionals,70200,0.57,15670
+2514,Applications programmers,Managers and professionals,81400,0.57,14330
+4226,Receptionists (general),Technicians and clerks,32100,0.57,8850
+3331,Clearing and forwarding agents,Technicians and clerks,45800,0.57,7560
+2412,Financial and investment advisers,Managers and professionals,72500,0.57,5730
+2521,Database designers and administrators,Managers and professionals,81200,0.57,1630
+4225,Inquiry clerks,Technicians and clerks,35800,0.57,1360
+3314,"Statistical, mathematical and related associate professionals",Technicians and clerks,58100,0.57,250
+4221,Travel consultants and clerks,Technicians and clerks,36000,0.56,3970
+2120,"Mathematicians, actuaries and statisticians",Managers and professionals,75800,0.56,930
+2431,Advertising and marketing professionals,Managers and professionals,64800,0.55,13530
+2519,Software and applications developers and analysts not elsewhere classified,Managers and professionals,78400,0.55,8920
+3342,Legal secretaries,Technicians and clerks,39300,0.55,5330
+2631,Economists,Managers and professionals,66700,0.55,5310
+2622,Librarians and related information professionals,Managers and professionals,41100,0.55,760
+3343,Administrative and executive secretaries,Technicians and clerks,45000,0.54,81750
+2642,Journalists,Managers and professionals,46400,0.54,4250
+4223,Telephone switchboard operators,Technicians and clerks,36200,0.54,1380
+2512,Software developers,Managers and professionals,97100,0.53,24390
+3321,Insurance representatives,Technicians and clerks,53000,0.53,7190
+3344,Medical secretaries,Technicians and clerks,37100,0.53,1540
+3514,Web technicians,Technicians and clerks,40900,0.53,880
+2523,Computer network professionals,Managers and professionals,78400,0.52,4150
+2411,Accountants,Managers and professionals,62900,0.51,20310
+4224,Hotel receptionists,Technicians and clerks,31100,0.51,6300
+2434,Information and communications technology sales professionals,Managers and professionals,92300,0.51,5220
+4413,"Coding, proofreading and related clerks",Technicians and clerks,37500,0.51,160
+4323,Transport clerks,Technicians and clerks,48800,0.5,26670
+2433,Technical and medical sales professionals (excluding ICT),Managers and professionals,78300,0.5,23970
+3313,Accounting associate professionals,Technicians and clerks,46500,0.49,81190
+3322,Commercial sales representatives,Technicians and clerks,44700,0.49,67740
+2511,Systems analysts,Managers and professionals,82300,0.49,14140
+3352,Government tax and excise officials,Technicians and clerks,41200,0.49,9990
+2529,Database and network professionals not elsewhere classified,Managers and professionals,82900,0.49,2540
+2166,Graphic and multimedia designers,Managers and professionals,53500,0.49,1020
+2153,Telecommunications engineers,Managers and professionals,73800,0.48,1910
+3332,Conference and event planners,Technicians and clerks,31000,0.48,920
+2632,"Sociologists, anthropologists and related professionals",Managers and professionals,53500,0.48,360
+3512,Information and communications technology user support technicians,Technicians and clerks,56700,0.47,7690
+1346,Financial and insurance services branch managers,Managers and professionals,122600,0.47,4020
+2621,Archivists and curators,Managers and professionals,42700,0.47,1820
+2633,"Philosophers, historians and political scientists",Managers and professionals,49500,0.47,450
+2656,"Announcers on radio, television and other media",Managers and professionals,56700,0.47,140
+4411,Library clerks,Technicians and clerks,36300,0.46,4290
+3353,Government social benefits officials,Technicians and clerks,38900,0.45,7850
+2423,Personnel and careers professionals,Managers and professionals,65800,0.45,6160
+3522,Telecommunications engineering technicians,Technicians and clerks,42400,0.45,3710
+4212,"Bookmakers, croupiers and related gaming workers",Technicians and clerks,38400,0.45,2260
+3315,Valuers and loss assessors,Technicians and clerks,54300,0.45,1690
+3339,Business services agents not elsewhere classified,Technicians and clerks,41100,0.44,43390
+1420,Retail and wholesale trade managers,Managers and professionals,54700,0.44,9130
+1330,Information and communications technology service managers,Managers and professionals,127600,0.44,8070
+4322,Production clerks,Technicians and clerks,46000,0.44,7980
+3511,Information and communications technology operations technicians,Technicians and clerks,51400,0.43,19960
+3341,Office supervisors,Technicians and clerks,54500,0.43,15920
+3513,Computer network and systems technicians,Technicians and clerks,53500,0.43,11920
+4214,Debt collectors and related workers,Technicians and clerks,39000,0.43,1800
+3354,Government licensing officials,Technicians and clerks,43200,0.43,1630
+2432,Public relations professionals,Managers and professionals,64400,0.43,1590
+2422,Policy administration professionals,Managers and professionals,64600,0.42,29530
+1219,Business services and administration managers not elsewhere classified,Managers and professionals,79400,0.42,9380
+2152,Electronics engineers,Managers and professionals,75800,0.42,5230
+4229,Client information workers not elsewhere classified,Technicians and clerks,38500,0.42,220
+1221,Sales and marketing managers,Managers and professionals,97800,0.41,13170
+4412,Mail carriers and sorting clerks,Technicians and clerks,29800,0.41,9970
+2424,Training and staff development professionals,Managers and professionals,63700,0.41,1810
+2265,Dieticians and nutritionists,Managers and professionals,43900,0.41,320
+2164,Town and traffic planners,Managers and professionals,78400,0.41,220
+2131,"Biologists, botanists, zoologists and related professionals",Managers and professionals,61000,0.4,6940
+1223,Research and development managers,Managers and professionals,100600,0.4,3940
+5230,Cashiers and ticket clerks,"Service, sales, manual and other",35200,0.39,18680
+3323,Buyers,Technicians and clerks,47900,0.39,17370
+3333,Employment agents and contractors,Technicians and clerks,43700,0.39,2800
+2113,Chemists,Managers and professionals,54800,0.39,2290
+2634,Psychologists,Managers and professionals,48300,0.39,2230
+3411,Legal and related associate professionals,Technicians and clerks,43700,0.39,2030
+3431,Photographers,Technicians and clerks,38300,0.39,350
+5223,Shop sales assistants,"Service, sales, manual and other",30200,0.38,122970
+1321,Manufacturing managers,Managers and professionals,91100,0.38,17220
+3114,Electronics engineering technicians,Technicians and clerks,48500,0.38,12370
+1324,"Supply, distribution and related managers",Managers and professionals,72300,0.38,10640
+1120,Managing directors and chief executives,Managers and professionals,109800,0.38,6080
+1349,Professional services managers not elsewhere classified,Managers and professionals,69400,0.38,4130
+3141,Life science technicians (excluding medical),Technicians and clerks,42300,0.38,3700
+2111,Physicists and astronomers,Managers and professionals,69300,0.38,2450
+2133,Environmental protection professionals,Managers and professionals,46600,0.38,1870
+1112,Senior government officials,Managers and professionals,83300,0.38,1820
+2143,Environmental engineers,Managers and professionals,57800,0.38,700
+9623,Meter readers and vending-machine collectors,"Service, sales, manual and other",41100,0.38,380
+4321,Stock clerks,Technicians and clerks,38400,0.37,27460
+2310,University and higher education teachers,Managers and professionals,57000,0.37,23390
+2141,Industrial and production engineers,Managers and professionals,58700,0.37,21580
+1211,Finance managers,Managers and professionals,103700,0.37,10700
+2619,Legal professionals not elsewhere classified,Managers and professionals,65400,0.37,7420
+3432,Interior designers and decorators,Technicians and clerks,35300,0.37,5740
+4415,Filing and copying clerks,Technicians and clerks,37400,0.37,2790
+1344,Social welfare managers,Managers and professionals,68100,0.37,1520
+2654,"Film, stage and related directors and producers",Managers and professionals,44000,0.37,1280
+3433,"Gallery, museum and library technicians",Technicians and clerks,37400,0.37,760
+1411,Hotel managers,Managers and professionals,45700,0.37,740
+3422,"Sports coaches, instructors and officials",Technicians and clerks,36300,0.37,670
+5222,Shop supervisors,"Service, sales, manual and other",41500,0.36,24150
+1345,Education managers,Managers and professionals,77500,0.36,11980
+1342,Health service managers,Managers and professionals,88400,0.36,4930
+1212,Human resource managers,Managers and professionals,96800,0.36,3790
+2611,Lawyers,Managers and professionals,38200,0.36,2140
+3359,Government regulatory associate professionals not elsewhere classified,Technicians and clerks,46800,0.36,1540
+1412,Restaurant managers,Managers and professionals,44800,0.36,860
+2114,Geologists and geophysicists,Managers and professionals,58500,0.36,430
+3122,Manufacturing supervisors,Technicians and clerks,52600,0.35,47400
+2320,Vocational education teachers,Managers and professionals,48500,0.35,18750
+3256,Medical assistants,Technicians and clerks,47600,0.35,7940
+3118,Draughtspersons,Technicians and clerks,38300,0.35,5010
+2145,Chemical engineers,Managers and professionals,69900,0.35,4540
+2354,Other music teachers,Managers and professionals,48400,0.35,3160
+3334,Real estate agents and property managers,Technicians and clerks,35600,0.35,2090
+2355,Other arts teachers,Managers and professionals,48900,0.35,1570
+3521,Broadcasting and audio-visual technicians,Technicians and clerks,48300,0.35,1520
+2163,Product and garment designers,Managers and professionals,56600,0.35,770
+1322,Mining managers,Managers and professionals,88000,0.35,320
+1323,Construction managers,Managers and professionals,70900,0.34,6670
+1343,Aged care service managers,Managers and professionals,62400,0.34,570
+3155,Air traffic safety electronics technicians,Technicians and clerks,183200,0.34,120
+2359,Teaching professionals not elsewhere classified,Managers and professionals,42200,0.33,15710
+3412,Social work associate professionals,Technicians and clerks,44400,0.33,12180
+2262,Pharmacists,Managers and professionals,67200,0.33,5410
+8219,Assemblers not elsewhere classified,"Service, sales, manual and other",34700,0.32,58350
+2144,Mechanical engineers,Managers and professionals,71900,0.32,19230
+3116,Chemical engineering technicians,Technicians and clerks,47000,0.32,12820
+3351,Customs and border inspectors,Technicians and clerks,55700,0.32,3210
+1431,"Sports, recreation and cultural centre managers",Managers and professionals,57600,0.32,1380
+7543,Product graders and testers (except foods and beverages),"Service, sales, manual and other",40100,0.31,18430
+2151,Electrical engineers,Managers and professionals,72900,0.31,7990
+3212,Medical and pathology laboratory technicians,Technicians and clerks,51200,0.31,7180
+2612,Judges,Managers and professionals,47300,0.31,2110
+7515,Food and beverage tasters and graders,"Service, sales, manual and other",36100,0.31,1580
+3154,Air traffic controllers,Technicians and clerks,279400,0.31,420
+2330,Secondary education teachers,Managers and professionals,51700,0.3,51270
+2142,Civil engineers,Managers and professionals,63900,0.3,12920
+2149,Engineering professionals not elsewhere classified,Managers and professionals,66900,0.3,8310
+1341,Child care service managers,Managers and professionals,59000,0.3,4030
+3213,Pharmaceutical technicians and assistants,Technicians and clerks,46100,0.3,4030
+3259,Health associate professionals not elsewhere classified,Technicians and clerks,45800,0.3,1780
+2222,Midwifery professionals,Managers and professionals,62500,0.3,380
+2211,Generalist medical practitioners,Managers and professionals,42300,0.29,6000
+2132,"Farming, forestry and fisheries advisers",Managers and professionals,50700,0.29,4820
+3121,Mining supervisors,Technicians and clerks,57600,0.29,1580
+3133,Chemical processing plant controllers,Technicians and clerks,49700,0.29,1170
+2146,"Mining engineers, metallurgists and related professionals",Managers and professionals,62600,0.29,420
+8212,Electrical and electronic equipment assemblers,"Service, sales, manual and other",35300,0.28,42850
+3112,Civil engineering technicians,Technicians and clerks,43600,0.28,31620
+5131,Waiters,"Service, sales, manual and other",23300,0.28,25620
+8322,"Car, taxi and van drivers","Service, sales, manual and other",30500,0.28,22890
+3123,Construction supervisors,Technicians and clerks,44400,0.28,13270
+2635,Social work and counselling professionals,Managers and professionals,43900,0.28,5020
+2652,"Musicians, singers and composers",Managers and professionals,42600,0.28,2370
+8171,Pulp and papermaking plant operators,"Service, sales, manual and other",42400,0.28,2030
+3117,Mining and metallurgical technicians,Technicians and clerks,52900,0.28,1840
+2264,Physiotherapists,Managers and professionals,45400,0.28,1440
+3131,Power production plant operators,Technicians and clerks,52500,0.28,350
+8211,Mechanical machinery assemblers,"Service, sales, manual and other",41600,0.27,37970
+2212,Specialist medical practitioners,Managers and professionals,103800,0.27,25600
+3113,Electrical engineering technicians,Technicians and clerks,55500,0.27,21960
+5153,Building caretakers,"Service, sales, manual and other",32800,0.27,14890
+1311,Agricultural and forestry production managers,Managers and professionals,59100,0.27,3400
+3115,Mechanical engineering technicians,Technicians and clerks,49400,0.26,50770
+2341,Primary school teachers,Managers and professionals,51100,0.26,26420
+8121,Metal processing plant operators,"Service, sales, manual and other",41000,0.26,21550
+3119,Physical and engineering science technicians not elsewhere classified,Technicians and clerks,47200,0.26,18120
+3142,Agricultural technicians,Technicians and clerks,43300,0.26,8150
+5132,Bartenders,"Service, sales, manual and other",24400,0.26,4190
+3111,Chemical and physical science technicians,Technicians and clerks,44000,0.26,3880
+2221,Nursing professionals,Managers and professionals,66900,0.25,20090
+5322,Home-based personal care workers,"Service, sales, manual and other",35300,0.25,9790
+7421,Electronics mechanics and servicers,"Service, sales, manual and other",47400,0.25,8020
+7322,Printers,"Service, sales, manual and other",32700,0.25,5840
+5112,Transport conductors,"Service, sales, manual and other",47500,0.25,3520
+3434,Chefs,Technicians and clerks,41300,0.25,2130
+8332,Heavy truck and lorry drivers,"Service, sales, manual and other",34900,0.24,93150
+5312,Teachers' aides,"Service, sales, manual and other",32700,0.24,19140
+8131,Chemical products plant and machine operators,"Service, sales, manual and other",43500,0.24,12020
+5245,Service station attendants,"Service, sales, manual and other",28000,0.24,11070
+5246,Food service counter attendants,"Service, sales, manual and other",28100,0.24,5470
+7422,Information and communications technology installers and servicers,"Service, sales, manual and other",45800,0.24,2010
+2267,Optometrists and ophthalmic opticians,Managers and professionals,37400,0.24,1020
+3257,Environmental and occupational health inspectors and associates,Technicians and clerks,39200,0.24,890
+3355,Police inspectors and detectives,Technicians and clerks,56800,0.23,37180
+8114,"Cement, stone and other mineral products machine operators","Service, sales, manual and other",45400,0.23,2380
+1113,Traditional chiefs and heads of villages,Managers and professionals,65900,0.23,180
+3221,Nursing associate professionals,Technicians and clerks,48300,0.22,54310
+5151,"Cleaning and housekeeping supervisors in offices, hotels and other establishments","Service, sales, manual and other",35800,0.22,19360
+8183,"Packing, bottling and labelling machine operators","Service, sales, manual and other",32700,0.22,7030
+3258,Ambulance workers,Technicians and clerks,72100,0.22,3800
+3211,Medical imaging and therapeutic equipment technicians,Technicians and clerks,61600,0.22,2990
+7523,Woodworking machine tool setters and operators,"Service, sales, manual and other",32700,0.22,2180
+7521,Wood treaters,"Service, sales, manual and other",29600,0.22,1340
+7323,Print finishing and binding workers,"Service, sales, manual and other",30500,0.22,40
+2342,Early childhood educators,Managers and professionals,40300,0.21,28270
+7213,Sheet metal workers,"Service, sales, manual and other",45000,0.21,5620
+7127,Air conditioning and refrigeration mechanics,"Service, sales, manual and other",37000,0.21,4450
+8112,Mineral and stone processing plant operators,"Service, sales, manual and other",41600,0.21,1830
+3143,Forestry technicians,Technicians and clerks,41300,0.21,1820
+7311,Precision-instrument makers and repairers,"Service, sales, manual and other",45300,0.21,810
+2651,Visual artists,Managers and professionals,48800,0.21,110
+8344,Lifting truck operators,"Service, sales, manual and other",37700,0.2,99970
+7222,Toolmakers and related workers,"Service, sales, manual and other",40000,0.2,64150
+5414,Security guards,"Service, sales, manual and other",24500,0.2,34650
+8311,Locomotive engine drivers,"Service, sales, manual and other",59900,0.2,8830
+9321,Hand packers,"Service, sales, manual and other",28200,0.2,8350
+8122,"Metal finishing, plating and coating machine operators","Service, sales, manual and other",35600,0.2,7260
+8182,Steam engine and boiler operators,"Service, sales, manual and other",42400,0.2,2750
+3222,Midwifery associate professionals,Technicians and clerks,54900,0.2,1450
+9334,Shelf fillers,"Service, sales, manual and other",33800,0.2,740
+7411,Building and related electricians,"Service, sales, manual and other",42600,0.19,7730
+5311,Child care workers,"Service, sales, manual and other",30000,0.19,1940
+7232,Aircraft engine mechanics and repairers,"Service, sales, manual and other",54200,0.19,1190
+8113,Well drillers and borers and related workers,"Service, sales, manual and other",50000,0.19,600
+5120,Cooks,"Service, sales, manual and other",27000,0.18,51310
+7223,Metal working machine tool setters and operators,"Service, sales, manual and other",43100,0.18,50790
+7231,Motor vehicle mechanics and repairers,"Service, sales, manual and other",36700,0.18,26190
+8331,Bus and tram drivers,"Service, sales, manual and other",49400,0.18,17460
+7126,Plumbers and pipe fitters,"Service, sales, manual and other",36200,0.18,15350
+5411,Fire fighters,"Service, sales, manual and other",53400,0.18,12130
+8141,Rubber products machine operators,"Service, sales, manual and other",42000,0.18,11810
+6113,"Gardeners, horticultural and nursery growers","Service, sales, manual and other",31400,0.18,6310
+8343,"Crane, hoist and related plant operators","Service, sales, manual and other",40900,0.18,4190
+8143,Paper products machine operators,"Service, sales, manual and other",36400,0.18,3020
+3214,Medical and dental prosthetic technicians,Technicians and clerks,36300,0.18,2210
+5142,Beauticians and related workers,"Service, sales, manual and other",23900,0.18,2150
+9612,Refuse sorters,"Service, sales, manual and other",30600,0.18,2100
+9411,Fast food preparers,"Service, sales, manual and other",26400,0.18,1560
+7314,Potters and related workers,"Service, sales, manual and other",43100,0.18,930
+7534,Upholsterers and related workers,"Service, sales, manual and other",33200,0.18,700
+6111,Field crop and vegetable growers,"Service, sales, manual and other",25600,0.18,110
+7233,Agricultural and industrial machinery mechanics and repairers,"Service, sales, manual and other",44200,0.17,37230
+7412,Electrical mechanics and fitters,"Service, sales, manual and other",45000,0.17,29430
+8142,Plastic products machine operators,"Service, sales, manual and other",35600,0.17,27250
+6121,Livestock and dairy producers,"Service, sales, manual and other",36700,0.17,10520
+8181,Glass and ceramics plant operators,"Service, sales, manual and other",43600,0.17,9840
+7512,"Bakers, pastry-cooks and confectionery makers","Service, sales, manual and other",30400,0.17,7030
+8312,"Railway brake, signal and switch operators","Service, sales, manual and other",44800,0.17,5100
+3255,Physiotherapy technicians and assistants,Technicians and clerks,43300,0.17,4080
+8111,Miners and quarriers,"Service, sales, manual and other",50200,0.17,2660
+7224,"Metal polishers, wheel grinders and tool sharpeners","Service, sales, manual and other",36600,0.17,2580
+2636,Religious professionals,Managers and professionals,26200,0.17,2010
+7532,Garment and related patternmakers and cutters,"Service, sales, manual and other",30400,0.17,1060
+7221,"Blacksmiths, hammersmiths and forging press workers","Service, sales, manual and other",36300,0.17,560
+7522,Cabinet-makers and related workers,"Service, sales, manual and other",27600,0.16,7960
+8157,Laundry machine operators,"Service, sales, manual and other",26700,0.16,2820
+8159,"Textile, fur and leather products machine operators not elsewhere classified","Service, sales, manual and other",30800,0.16,2610
+8152,Weaving and knitting machine operators,"Service, sales, manual and other",36800,0.16,1180
+5329,Personal care workers in health services not elsewhere classified,"Service, sales, manual and other",36300,0.15,28400
+8160,Food and related products machine operators,"Service, sales, manual and other",36200,0.15,17050
+7413,Electrical line installers and repairers,"Service, sales, manual and other",48900,0.15,6360
+2261,Dentists,Managers and professionals,42800,0.15,5070
+8153,Sewing machine operators,"Service, sales, manual and other",34600,0.15,2980
+8151,"Fibre preparing, spinning and winding machine operators","Service, sales, manual and other",35400,0.15,950
+7531,"Tailors, dressmakers, furriers and hatters","Service, sales, manual and other",32200,0.15,330
+5321,Health care assistants,"Service, sales, manual and other",38500,0.14,31770
+9333,Freight handlers,"Service, sales, manual and other",30300,0.14,23170
+5412,Police officers,"Service, sales, manual and other",54300,0.14,7770
+5413,Prison guards,"Service, sales, manual and other",52800,0.14,6210
+8172,Wood processing plant operators,"Service, sales, manual and other",34800,0.14,2980
+7549,Craft and related workers not elsewhere classified,"Service, sales, manual and other",39700,0.14,1570
+5164,Pet groomers and animal care workers,"Service, sales, manual and other",35300,0.14,1010
+9121,Hand launderers and pressers,"Service, sales, manual and other",27300,0.14,890
+7317,"Handicraft workers in wood, basketry and related materials","Service, sales, manual and other",34900,0.14,60
+7212,Welders and flame cutters,"Service, sales, manual and other",43200,0.13,21850
+8342,Earthmoving and related plant operators,"Service, sales, manual and other",42900,0.13,11280
+9412,Kitchen helpers,"Service, sales, manual and other",22100,0.13,9400
+7511,"Butchers, fishmongers and related food preparers","Service, sales, manual and other",32400,0.13,5230
+7115,Carpenters and joiners,"Service, sales, manual and other",32000,0.13,4030
+7211,Metal moulders and coremakers,"Service, sales, manual and other",38100,0.13,1830
+7131,Painters and related workers,"Service, sales, manual and other",27600,0.13,1460
+7124,Insulation workers,"Service, sales, manual and other",37900,0.13,1330
+7215,Riggers and cable splicers,"Service, sales, manual and other",54000,0.13,350
+9112,"Cleaners and helpers in offices, hotels and other establishments","Service, sales, manual and other",24100,0.12,68620
+9329,Manufacturing labourers not elsewhere classified,"Service, sales, manual and other",29400,0.12,51210
+8341,Mobile farm and forestry plant operators,"Service, sales, manual and other",38300,0.12,14770
+7533,"Sewing, embroidery and related workers","Service, sales, manual and other",24200,0.12,8660
+7132,Spray painters and varnishers,"Service, sales, manual and other",42500,0.12,7170
+6210,Forestry and related workers,"Service, sales, manual and other",36000,0.12,2980
+9214,Garden and horticultural labourers,"Service, sales, manual and other",22300,0.12,1250
+3413,Religious associate professionals,Technicians and clerks,28500,0.12,640
+9622,Odd job persons,"Service, sales, manual and other",27500,0.11,6200
+7214,Structural metal preparers and erectors,"Service, sales, manual and other",36800,0.11,4020
+9311,Mining and quarrying labourers,"Service, sales, manual and other",40000,0.11,520
+7122,Floor layers and tile setters,"Service, sales, manual and other",25700,0.1,1780
+7114,"Concrete placers, concrete finishers and related workers","Service, sales, manual and other",39200,0.1,1720
+9129,Other cleaning workers,"Service, sales, manual and other",35900,0.1,180
+7119,Building frame and related trades workers not elsewhere classified,"Service, sales, manual and other",37500,0.09,18030
+9313,Building construction labourers,"Service, sales, manual and other",21100,0.09,16110
+7112,Bricklayers and related workers,"Service, sales, manual and other",29000,0.09,16050
+9613,Sweepers and related labourers,"Service, sales, manual and other",28600,0.09,11480
+9312,Civil engineering labourers,"Service, sales, manual and other",34200,0.09,4390
+9611,Garbage and recycling collectors,"Service, sales, manual and other",32200,0.09,3830
+9211,Crop farm labourers,"Service, sales, manual and other",29500,0.09,2220
+9122,Vehicle cleaners,"Service, sales, manual and other",27800,0.09,1320

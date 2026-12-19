@@ -1,16 +1,5 @@
 // Progressive enhancement only: the text and the occupation tables are already in the HTML. Charts: charts.js.
 (() => {
-const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-// "On this page": mark the section in view
-const links = $$('.toc a'), heads = links.map(a => document.getElementById(a.hash.slice(1)));
-if (links.length) {
-  const mark = () => {
-    let k = -1; heads.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * .35) k = i; });
-    links.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-  };
-  addEventListener('scroll', mark, {passive: true}); mark();
-}
-
 // Full table: sort and filter
 const T = document.getElementById('occupations');
 if (T) {

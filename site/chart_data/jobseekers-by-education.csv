@@ -1,0 +1,286 @@
+month,education,index,records,piece
+2026-11,University degree,175.1553,Complete,1
+2026-11,Upper secondary,146.1357,Complete,1
+2026-11,Basic,133.8222,Complete,1
+2026-10,University degree,175.3467,Complete,1
+2026-10,Upper secondary,145.8826,Complete,1
+2026-10,Basic,132.5882,Complete,1
+2026-09,University degree,176.2954,Complete,1
+2026-09,Upper secondary,145.5518,Complete,1
+2026-09,Basic,130.8042,Complete,1
+2026-08,University degree,192.8444,Complete,1
+2026-08,Upper secondary,145.7522,Complete,1
+2026-08,Basic,132.2942,Complete,1
+2026-07,University degree,184.1189,Complete,1
+2026-07,Upper secondary,143.1845,Complete,1
+2026-07,Basic,131.41,Complete,1
+2026-06,University degree,162.8095,Complete,1
+2026-06,Upper secondary,138.6497,Complete,1
+2026-06,Basic,131.7923,Complete,1
+2026-05,University degree,157.8618,Complete,1
+2026-05,Upper secondary,139.6024,Complete,1
+2026-05,Basic,134.5923,Complete,1
+2026-04,University degree,157.9299,Complete,1
+2026-04,Upper secondary,142.245,Complete,1
+2026-04,Basic,136.5964,Complete,1
+2026-03,University degree,158.0788,Complete,1
+2026-03,Upper secondary,147.2167,Complete,1
+2026-03,Basic,137.333,Complete,1
+2026-02,University degree,159.5337,Complete,1
+2026-02,Upper secondary,152.9165,Complete,1
+2026-02,Basic,138.2284,Complete,1
+2026-01,University degree,157.7384,Complete,1
+2026-01,Upper secondary,152.2952,Complete,1
+2026-01,Basic,136.1695,Complete,1
+2025-12,University degree,149.7915,Complete,1
+2025-12,Upper secondary,140.3402,Complete,1
+2025-12,Basic,130.4443,Complete,1
+2025-11,University degree,147.4177,Complete,1
+2025-11,Upper secondary,133.6079,Complete,1
+2025-11,Basic,127.3794,Complete,1
+2025-10,University degree,149.3789,Complete,1
+2025-10,Upper secondary,133.6017,Complete,1
+2025-10,Basic,125.9789,Complete,1
+2025-09,University degree,151.506,Complete,1
+2025-09,Upper secondary,132.7682,Complete,1
+2025-09,Basic,123.8697,Complete,1
+2025-08,University degree,163.32,Complete,1
+2025-08,Upper secondary,129.2305,Complete,1
+2025-08,Basic,121.6699,Complete,1
+2025-07,University degree,155.0328,Complete,1
+2025-07,Upper secondary,127.4013,Complete,1
+2025-07,Basic,122.183,Complete,1
+2025-06,University degree,135.4888,Complete,1
+2025-06,Upper secondary,121.9996,Complete,1
+2025-06,Basic,120.3364,Complete,1
+2025-05,University degree,131.4047,Complete,1
+2025-05,Upper secondary,122.1841,Complete,1
+2025-05,Basic,121.7772,Complete,1
+2025-04,University degree,130.5794,Complete,1
+2025-04,Upper secondary,123.7983,Complete,1
+2025-04,Basic,122.1662,Complete,1
+2025-03,University degree,128.4566,Complete,1
+2025-03,Upper secondary,126.5054,Complete,1
+2025-03,Basic,122.3909,Complete,1
+2025-02,University degree,129.52440000000001,Complete,1
+2025-02,Upper secondary,129.5127,Complete,1
+2025-02,Basic,121.8331,Complete,1
+2025-01,University degree,127.4866,Complete,1
+2025-01,Upper secondary,127.7736,Complete,1
+2025-01,Basic,118.7917,Complete,1
+2024-12,University degree,122.9218,Complete,1
+2024-12,Upper secondary,120.167,Complete,1
+2024-12,Basic,116.564,Complete,1
+2024-11,University degree,119.7609,Complete,1
+2024-11,Upper secondary,111.9363,Complete,1
+2024-11,Basic,112.7189,Complete,1
+2024-10,University degree,121.0117,Complete,1
+2024-10,Upper secondary,111.2852,Complete,1
+2024-10,Basic,111.8504,Complete,1
+2024-09,University degree,123.913,Complete,1
+2024-09,Upper secondary,112.1131,Complete,1
+2024-09,Basic,111.8795,Complete,1
+2024-08,University degree,132.7533,Complete,1
+2024-08,Upper secondary,109.0552,Complete,1
+2024-08,Basic,109.3612,Complete,1
+2024-07,University degree,127.6398,Complete,1
+2024-07,Upper secondary,107.4437,Complete,1
+2024-07,Basic,109.6038,Complete,1
+2024-06,University degree,111.2524,Complete,1
+2024-06,Upper secondary,103.1134,Complete,1
+2024-06,Basic,109.3467,Complete,1
+2024-05,University degree,108.3766,Complete,1
+2024-05,Upper secondary,103.6321,Complete,1
+2024-05,Basic,111.0971,Complete,1
+2024-04,University degree,108.0618,Complete,1
+2024-04,Upper secondary,106.3779,Complete,1
+2024-04,Basic,113.1873,Complete,1
+2024-03,University degree,107.9129,Complete,1
+2024-03,Upper secondary,111.2026,Complete,1
+2024-03,Basic,115.0003,Complete,1
+2024-02,University degree,109.6486,Complete,1
+2024-02,Upper secondary,115.689,Complete,1
+2024-02,Basic,115.6776,Complete,1
+2024-01,University degree,110.2144,Complete,1
+2024-01,Upper secondary,116.1133,Complete,1
+2024-01,Basic,114.2179,Complete,1
+2023-12,University degree,106.3728,Complete,1
+2023-12,Upper secondary,108.7681,Complete,1
+2023-12,Basic,108.8269,Complete,1
+2023-11,University degree,103.4629,Complete,1
+2023-11,Upper secondary,100.8252,Complete,1
+2023-11,Basic,104.5101,Complete,1
+2023-10,University degree,105.44970000000001,Complete,1
+2023-10,Upper secondary,100.0263,Complete,1
+2023-10,Basic,102.3864,Complete,1
+2023-09,University degree,108.3638,Complete,1
+2023-09,Upper secondary,101.3404,Complete,1
+2023-09,Basic,102.1617,Complete,1
+2023-08,University degree,118.825,Complete,1
+2023-08,Upper secondary,99.6741,Complete,1
+2023-08,Basic,99.6211,Complete,1
+2023-07,University degree,115.3578,Complete,1
+2023-07,Upper secondary,98.7137,Complete,1
+2023-07,Basic,99.9899,Complete,1
+2023-06,University degree,101.3656,Complete,1
+2023-06,Upper secondary,94.7662,Complete,1
+2023-06,Basic,99.8122,Complete,1
+2023-05,University degree,99.264,Complete,1
+2023-05,Upper secondary,96.4102,Complete,1
+2023-05,Basic,102.2981,Complete,1
+2023-04,University degree,99.8979,Complete,1
+2023-04,Upper secondary,100.1359,Complete,1
+2023-04,Basic,104.8332,Complete,1
+2023-03,University degree,101.4082,Complete,1
+2023-03,Upper secondary,106.0888,Complete,1
+2023-03,Basic,108.0244,Complete,1
+2023-02,University degree,103.0077,Complete,1
+2023-02,Upper secondary,111.3781,Complete,1
+2023-02,Basic,109.1712,Complete,1
+2023-01,University degree,103.6204,Complete,1
+2023-01,Upper secondary,112.4064,Complete,1
+2023-01,Basic,107.9685,Complete,1
+2022-12,University degree,102.5696,Complete,1
+2022-12,Upper secondary,107.2038,Complete,1
+2022-12,Basic,104.0496,Complete,1
+2022-11,University degree,100,Complete,1
+2022-11,Upper secondary,100,Complete,1
+2022-11,Basic,100,Complete,1
+2022-10,University degree,100.8253,Complete,1
+2022-10,Upper secondary,99.6034,Complete,1
+2022-10,Basic,98.8632,Complete,1
+2022-09,University degree,101.9187,Complete,1
+2022-09,Upper secondary,100.6206,Complete,1
+2022-09,Basic,97.5935,Complete,1
+2022-08,University degree,108.0065,Complete,1
+2022-08,Upper secondary,98.3192,Complete,1
+2022-08,Basic,94.5319,Complete,1
+2022-07,University degree,94.8439,Complete,1
+2022-07,Upper secondary,94.676,Complete,1
+2022-07,Basic,91.5151,Complete,1
+2022-06,University degree,80.907,Complete,1
+2022-06,Upper secondary,90.8117,Complete,1
+2022-06,Basic,90.9026,Complete,1
+2022-05,University degree,77.3037,Complete,1
+2022-05,Upper secondary,92.4232,Complete,1
+2022-05,Basic,93.9004,Complete,1
+2022-04,University degree,78.4013,Complete,1
+2022-04,Upper secondary,96.2556,Complete,1
+2022-04,Basic,96.5886,Complete,1
+2022-03,University degree,79.2989,Complete,1
+2022-03,Upper secondary,101.4887,Complete,1
+2022-03,Basic,98.2172,Complete,1
+2022-02,University degree,82.0897,Complete,1
+2022-02,Upper secondary,107.5553,Complete,1
+2022-02,Basic,99.5082,Complete,1
+2022-01,University degree,84.4423,Complete,1
+2022-01,Upper secondary,109.906,Complete,1
+2022-01,Basic,99.1729,Complete,1
+2021-12,University degree,85.6675,Complete,1
+2021-12,Upper secondary,105.9598,Complete,1
+2021-12,Basic,95.2607,Complete,1
+2021-11,University degree,84.7018,Complete,1
+2021-11,Upper secondary,99.1672,Complete,1
+2021-11,Basic,92.3534,Complete,1
+2021-10,University degree,88.2753,Complete,1
+2021-10,Upper secondary,101.7786,Complete,1
+2021-10,Basic,94.0681,Complete,1
+2021-09,University degree,92.699700000000007,Complete,1
+2021-09,Upper secondary,106.6865,Complete,1
+2021-09,Basic,96.678,Complete,1
+2021-08,University degree,101.723,Complete,1
+2021-08,Upper secondary,108.3826,Complete,1
+2021-08,Basic,97.997,Complete,1
+2021-07,University degree,100.5488,Complete,1
+2021-07,Upper secondary,109.6432,Complete,1
+2021-07,Basic,101.0675,Complete,1
+2021-06,University degree,92.2616,Complete,1
+2021-06,Upper secondary,110.0599,Complete,1
+2021-06,Basic,103.8294,Complete,1
+2021-05,University degree,93.6654,Complete,1
+2021-05,Upper secondary,115.7118,Complete,1
+2021-05,Basic,108.344,Complete,1
+2021-04,University degree,96.5711,Complete,1
+2021-04,Upper secondary,121.9733,Complete,1
+2021-04,Basic,110.9607,Complete,1
+2021-03,University degree,99.0045,Complete,1
+2021-03,Upper secondary,126.5033,Complete,1
+2021-03,Basic,112.7882,Complete,1
+2021-02,University degree,101.6762,Complete,1
+2021-02,Upper secondary,130.213,Complete,1
+2021-02,Basic,111.5241,Complete,1
+2021-01,University degree,103.8501,Complete,1
+2021-01,Upper secondary,129.8136,Complete,1
+2021-01,Basic,108.6861,Complete,1
+2020-12,University degree,102.0931,Complete,1
+2020-12,Upper secondary,121.7251,Complete,1
+2020-12,Basic,103.3164,Complete,1
+2020-11,University degree,100.2127,Complete,1
+2020-11,Upper secondary,112.8287,Complete,1
+2020-11,Basic,98.6453,Complete,1
+2020-10,University degree,100.5403,Complete,1
+2020-10,Upper secondary,110.9378,Complete,1
+2020-10,Basic,98.4318,Complete,1
+2020-09,University degree,101.9995,Complete,1
+2020-09,Upper secondary,112.8176,Complete,1
+2020-09,Basic,100.9758,Complete,1
+2020-08,University degree,106.3984,Complete,1
+2020-08,Upper secondary,113.1906,Complete,1
+2020-08,Basic,101.5246,Complete,1
+2020-07,University degree,104.4116,Complete,1
+2020-07,Upper secondary,113.5477,Complete,1
+2020-07,Basic,102.136,Complete,1
+2020-06,University degree,93.6272,Complete,1
+2020-06,Upper secondary,109.9247,Complete,1
+2020-06,Basic,99.592,Complete,1
+2020-05,University degree,91.5128,Complete,1
+2020-05,Upper secondary,109.9379,Complete,1
+2020-05,Basic,96.2466,Complete,1
+2020-04,University degree,86.8119,Complete,1
+2020-04,Upper secondary,105.6942,Complete,1
+2020-04,Basic,90.7685,Complete,1
+2020-03,University degree,74.7384,Complete,1
+2020-03,Upper secondary,92.2256,Complete,1
+2020-03,Basic,83.9501,Complete,1
+2020-02,University degree,72.4496,Complete,1
+2020-02,Upper secondary,93.032,Complete,1
+2020-02,Basic,85.1417,Complete,1
+2020-01,University degree,74.0449,Complete,1
+2020-01,Upper secondary,94.9527,Complete,1
+2020-01,Basic,84.5917,Complete,1
+2019-12,University degree,73.1473,Complete,1
+2019-12,Upper secondary,88.1338,Complete,1
+2019-12,Basic,79.6233,Complete,1
+2019-11,University degree,71.0797,Complete,1
+2019-11,Upper secondary,78.908,Complete,1
+2019-11,Basic,74.6471,Complete,1
+2019-10,University degree,72.8367,Complete,1
+2019-10,Upper secondary,78.6841,Complete,1
+2019-10,Basic,73.6847,Complete,1
+2019-09,University degree,77.0824,Complete,1
+2019-09,Upper secondary,81.19,Complete,1
+2019-09,Basic,74.5532,Complete,1
+2019-08,University degree,88.6412,Complete,1
+2019-08,Upper secondary,81.9798,Complete,1
+2019-08,Basic,73.4645,Complete,1
+2019-07,University degree,87.7946,Complete,1
+2019-07,Upper secondary,81.5048,Complete,1
+2019-07,Basic,74.8226,Complete,1
+2019-06,University degree,72.156,Complete,1
+2019-06,Upper secondary,77.2272,Complete,1
+2019-06,Basic,75.3233,Complete,1
+2019-05,University degree,69.3397,Complete,1
+2019-05,Upper secondary,78.7978,Complete,1
+2019-05,Basic,79.0667,Complete,1
+2019-04,University degree,70.097,Complete,1
+2019-04,Upper secondary,82.5845,Complete,1
+2019-04,Basic,82.9945,Complete,1
+2019-03,University degree,72.6963,Complete,1
+2019-03,Upper secondary,90.8713,Complete,1
+2019-03,Basic,88.2066,Complete,1
+2019-02,University degree,75.2829,Complete,1
+2019-02,Upper secondary,98.9308,Complete,1
+2019-02,Basic,90.5907,Complete,1
+2019-01,University degree,77.2654,Complete,1
+2019-01,Upper secondary,101.3924,Complete,1
+2019-01,Basic,90.1705,Complete,1

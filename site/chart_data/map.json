@@ -1,0 +1,63 @@
+{
+  "id": "map",
+  "data": "map.csv",
+  "type": "map",
+  "title": "Share of employed residents working in the most AI-exposed occupations",
+  "subtitle": "By ORP (municipality with extended powers), 2021. Modelled estimate",
+  "aes": [
+    {
+      "type": "geometry",
+      "field": "code",
+      "labeller": "orp",
+      "label": "ORP"
+    },
+    {
+      "type": "fill",
+      "field": "share",
+      "label": "Share in the most exposed occupations",
+      "format": "percent"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Census 2021 open data",
+      "url": "https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data"
+    },
+    {
+      "name": "ISPV",
+      "dataset": "Average Earnings Information System, 2024",
+      "url": "https://www.ispv.cz/"
+    },
+    {
+      "name": "ILO",
+      "dataset": "GenAI exposure index 2025 (ILO Working Paper 140)",
+      "url": "https://github.com/pgmyrek/2025_GenAI_scores_ISCO08"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "ORP boundaries (ČSÚ geodata)",
+      "url": "https://geodata.csu.gov.cz/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "data_note": "Most exposed fifth: occupations scoring 0.48 or more, together 20 % of workers. National average 19.8 %. Occupations below the 1-digit level are estimated from regional and national mixes, so steps at regional borders can be artefacts.",
+  "options": {
+    "geo": "orp.geojson",
+    "geo_key": "kod_orp_p",
+    "fill_domain": [0.1, 0.3],
+    "scheme": ["#D9E5F2", "#ADC8E8", "#7AA6D9", "#4479BF", "#1B4D8F"],
+    "table": [
+      {
+        "field": "region",
+        "label": "Region"
+      },
+      {
+        "field": "employed",
+        "label": "Employed residents"
+      }
+    ]
+  },
+  "last_updated": "2026-12-19",
+  "rows": 206
+}

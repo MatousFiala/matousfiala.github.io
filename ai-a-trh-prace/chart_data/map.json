@@ -38,7 +38,7 @@
       "name": "ČSÚ",
       "dataset": "ORP boundaries (ČSÚ geodata)",
       "url": "https://geodata.csu.gov.cz/",
-      "retrieved": "2026-12-18"
+      "retrieved": "2026-12-19"
     }
   ],
   "data_note": "Most exposed fifth: occupations scoring 0.48 or more, together 20 % of workers. National average 19.8 %. Occupations below the 1-digit level are estimated from regional and national mixes, so steps at regional borders can be artefacts.",
@@ -58,6 +58,6 @@
       }
     ]
   },
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "rows": 206
 }

@@ -1,0 +1,77 @@
+{
+  "id": "jobseekers-by-exposure",
+  "data": "jobseekers-by-exposure.csv",
+  "type": "line",
+  "title": "Registered jobseekers by AI exposure of the occupation they seek",
+  "subtitle": "Index, November 2022 = 100. Occupations grouped into fifths by ILO exposure score; grey lines are the middle three. Dotted: incomplete records, where the most exposed fifth looks too low",
+  "aes": [
+    {
+      "type": "x",
+      "field": "month",
+      "label": "Month",
+      "format": "month"
+    },
+    {
+      "type": "y",
+      "field": "index",
+      "label": "Index"
+    },
+    {
+      "type": "colour",
+      "field": "group",
+      "label": "Occupations",
+      "colours": {
+        "Most exposed fifth": "#1D5FAE",
+        "Least exposed fifth": "#E2662B"
+      }
+    },
+    {
+      "type": "linetype",
+      "field": "records",
+      "label": "Records",
+      "dashes": {
+        "Incomplete": "1.5 4"
+      }
+    },
+    {
+      "type": "group",
+      "field": "piece"
+    }
+  ],
+  "source": [
+    {
+      "name": "MPSV",
+      "dataset": "Registered jobseekers, MPSV and Labour Office open data",
+      "url": "https://data.mpsv.cz/portal"
+    },
+    {
+      "name": "ILO",
+      "dataset": "GenAI exposure index 2025 (ILO Working Paper 140)",
+      "url": "https://github.com/pgmyrek/2025_GenAI_scores_ISCO08"
+    }
+  ],
+  "data_note": "Scaled up for jobseekers without an occupation code. From January 2025 to March 2026 up to half had none, professionals most often, so the most exposed fifth looks too low and the least exposed too high (dotted).",
+  "options": {
+    "y_zero": false,
+    "highlight": ["Most exposed fifth", "Least exposed fifth"],
+    "height": 400,
+    "annotations": [
+      {
+        "x": ["2025-01", "2026-03"],
+        "label": "Records break",
+        "align": "bottom",
+        "opacity": 0.1
+      },
+      {
+        "x": "2022-11",
+        "label": "ChatGPT launched"
+      },
+      {
+        "y": 100,
+        "dash": false
+      }
+    ]
+  },
+  "last_updated": "2026-12-19",
+  "rows": 475
+}

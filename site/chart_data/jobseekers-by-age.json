@@ -1,0 +1,72 @@
+{
+  "id": "jobseekers-by-age",
+  "data": "jobseekers-by-age.csv",
+  "type": "line",
+  "title": "How much faster jobseekers in exposed occupations grew, by age",
+  "subtitle": "Jobseekers in the two most exposed fifths relative to the other three, change since November 2022. Grey lines: 26–35, 36–50 and 51+. Dotted: incomplete records",
+  "aes": [
+    {
+      "type": "x",
+      "field": "month",
+      "label": "Month",
+      "format": "month"
+    },
+    {
+      "type": "y",
+      "field": "change",
+      "label": "Relative change",
+      "format": "percent"
+    },
+    {
+      "type": "colour",
+      "field": "age",
+      "label": "Age",
+      "colours": {
+        "25 or under": "#1D5FAE"
+      }
+    },
+    {
+      "type": "linetype",
+      "field": "records",
+      "label": "Records",
+      "dashes": {
+        "Incomplete": "1.5 4"
+      }
+    },
+    {
+      "type": "group",
+      "field": "piece"
+    }
+  ],
+  "source": [
+    {
+      "name": "MPSV",
+      "dataset": "Registered jobseekers, MPSV and Labour Office open data",
+      "url": "https://data.mpsv.cz/portal"
+    },
+    {
+      "name": "ILO",
+      "dataset": "GenAI exposure index 2025 (ILO Working Paper 140)",
+      "url": "https://github.com/pgmyrek/2025_GenAI_scores_ISCO08"
+    }
+  ],
+  "data_note": "Above zero: exposed occupations grew faster. From 2025 the youngest group is 24 or under. Dotted months are biased as in the first chart; there are no age data for January to August 2025.",
+  "options": {
+    "highlight": "25 or under",
+    "height": 400,
+    "annotations": [
+      {
+        "x": ["2025-01", "2026-03"],
+        "label": "Records break",
+        "align": "top",
+        "opacity": 0.1
+      },
+      {
+        "x": "2022-11",
+        "label": "ChatGPT launched"
+      }
+    ]
+  },
+  "last_updated": "2026-12-19",
+  "rows": 348
+}
